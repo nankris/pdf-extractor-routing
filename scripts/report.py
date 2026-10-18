@@ -7,20 +7,25 @@ names={'pymupdf':'PyMuPDF','pymupdf4llm':'PyMuPDF4LLM','docling':'Docling','tess
 pct=lambda x:f'{100*x:.2f}%'
 ci=lambda x:f'[{100*x[0]:.2f}, {100*x[1]:.2f}]'
 best=names[s['best_single']];gain=100*s['accuracy_gain'];speed=100*s['latency_reduction'];headline=f'{gain:+.2f} percentage points'
+failure_reasons=[]
+if s['accuracy_gain_ci'][1]<.02: failure_reasons.append('the accuracy-gain interval stays below the required 2 percentage points')
+if s['latency_reduction_ci'][1]<.10: failure_reasons.append('the latency-reduction interval stays below the required 10 percent')
+reason=('H2 misses its preregistered target because '+ ' and '.join(failure_reasons)+'.') if failure_reasons else 'The H2 verdict follows the joint preregistered accuracy and latency rule.'
 timing=json.loads((R/'results/timing.json').read_text())
 time_line=f"Timing: estimated {timing['estimated_minutes']} min; actual {timing.get('actual_minutes','pending')} min; NVIDIA L4; {timing.get('CU_report','pending')} CU."
 rows=['| Engine | Digital NES | Table cell F1 | Scan NES | Composite [95% CI] | Warm s/page [95% CI] | Max sampled host RSS MiB |','|---|---:|---:|---:|---:|---:|---:|']
 for e in s['engines']:
  rows.append(f"| {names[e['engine']]} | {pct(e['digital'])} | {pct(e['table'])} | {pct(e['scan'])} | {pct(e['accuracy'])} {ci(e['accuracy_ci'])} | {e['latency_s']:.3f} [{e['latency_ci'][0]:.3f}, {e['latency_ci'][1]:.3f}] | {e['peak_rss_mb']:.1f} |")
-rows.append(f"| Fixed router | {pct(s['routing_policy'][0]['accuracy'])} | {pct(s['routing_policy'][1]['accuracy'])} | {pct(s['routing_policy'][2]['accuracy'])} | {pct(s['router_accuracy'])} {ci(s['router_accuracy_ci'])} | {s['router_latency_s']:.3f} | See selected engines |")
+rows.append(f"| Fixed router | {pct(s['routing_policy'][0]['accuracy'])} | {pct(s['routing_policy'][1]['accuracy'])} | {pct(s['routing_policy'][2]['accuracy'])} | {pct(s['router_accuracy'])} {ci(s['router_accuracy_ci'])} | {s['router_latency_s']:.3f} [{s['router_latency_ci'][0]:.3f}, {s['router_latency_ci'][1]:.3f}] | See selected engines |")
 table='\n'.join(rows)
 policy='| Known type | Fixed choice | Accuracy [95% CI] | Warm s/page [95% CI] |\n|---|---|---:|---:|\n'+'\n'.join(f"| {p['type']} | {names[p['engine']]} | {pct(p['accuracy'])} {ci(p['accuracy_ci'])} | {p['latency_s']:.3f} [{p['latency_ci'][0]:.3f}, {p['latency_ci'][1]:.3f}] |" for p in s['routing_policy'])
+provisional_table='| Known type | Provisional choice | Observed accuracy | Warm s/page |\n|---|---|---:|---:|\n'+'\n'.join(f"| {p['type']} | {names[p['engine']]} | {pct(p['accuracy'])} | {p['latency_s']:.3f} |" for p in s['provisional_policy'])
 h1rows='\n'.join(f"| {names[e]} | {100*s['H1_deficits'][i]:.2f} | [{100*s['H1_adjusted_ci'][0][i]:.2f}, {100*s['H1_adjusted_ci'][1][i]:.2f}] |" for i,e in enumerate(names))
 text=f'''# PDF extraction routing: a fresh-data test
 
 **Headline number: {headline}** in composite accuracy for the fixed router versus the best single engine, {best}. Paired stratified bootstrap 95% CI: {ci(s['accuracy_gain_ci'])} percentage points.
 
-**Verdicts: H1 {s['H1']}; H2 {s['H2']}.** These apply to the preregistered margins and this corpus.
+**Verdicts: H1 {s['H1']}; H2 {s['H2']}.** These apply to the preregistered margins and this corpus. PyMuPDF4LLM tied or led all three type means; its adjusted maximum-deficit interval is [0, 0] pp in these bootstrap resamples.\n\n**Plain-English takeaway:** The preselected router made these pages less accurate and slower to extract. PyMuPDF4LLM was the strongest single choice here, while a cheaper route for simple text and tables needs a new test.
 
 The fixed router scored {pct(s['router_accuracy'])}, compared with {pct(s['best_single_accuracy'])} for {best}. Its warm latency was {s['router_latency_s']:.3f} seconds per page versus {s['best_single_latency_s']:.3f}, so the expected combination of better accuracy and lower latency has verdict {s['H2']}.
 
@@ -32,7 +37,7 @@ Composite is one third digital NES, one third table cell F1, one third scan NES.
 
 This is the preregistered policy, requiring known types with zero dispatch overhead. It is not a fitted automatic classifier. `scripts/route.py` implements it. The confirmation data must not be reused as a fresh validation set for a newly optimized policy.
 
-H2 accuracy gain: {gain:+.2f} pp, 95% CI {ci(s['accuracy_gain_ci'])} pp; required lower bound >2 pp. Fractional latency reduction: {speed:+.2f}%, 95% CI {ci(s['latency_reduction_ci'])}%; required lower bound >10%. Positive reduction means faster. The most accurate single engine is reselected in each bootstrap sample.
+A provisional policy derived from confirmation, choosing the fastest engine among exact accuracy ties, is below. These are descriptive same-data estimates, not a fresh test: observed composite {pct(s['provisional_accuracy'])}, latency {s['provisional_latency_s']:.3f} seconds/page. It does not replace the failed preregistered policy or change either verdict.\n\n{provisional_table}\n\nH2 accuracy gain: {gain:+.2f} pp, 95% CI {ci(s['accuracy_gain_ci'])} pp; required lower bound >2 pp. Fractional latency reduction: {speed:+.2f}%, 95% CI {ci(s['latency_reduction_ci'])}%; required lower bound >10%. Positive reduction means faster. The most accurate single engine is reselected in each bootstrap sample.
 
 H1 uses each engine's maximum type-specific mean deficit. Simultaneous intervals are Bonferroni-adjusted 98.75% per-engine percentile intervals, with a 2 pp practical margin:
 
@@ -40,9 +45,11 @@ H1 uses each engine's maximum type-specific mean deficit. Simultaneous intervals
 |---|---:|---:|
 {h1rows}
 
+{reason}
+
 The predictions and decision rules remain those committed in `4b59cf0`, before any confirmation. Source-selected routes were not replaced with confirmation winners.
 
-Caveats: Digital text and table pages are controlled renders of independently labelled public HF content. Tables have regular borders, bounded text, at most 12 body rows and six columns; there are no merged cells, multipage layouts or chart tests. Exact cell multiset F1 ignores row/column position and spans; it is not TEDS. Tesseract returns flat text and therefore scores zero structured cell F1, even when it recovers table words. Table NES is also retained in the raw CSV. FUNSD annotation order is counted as truth, so scan NES penalizes reading-order disagreement as well as OCR errors. Lost fields are exact normalized table cells for tables and token occurrences elsewhere; see `results/lost_fields.csv`, not a pooled field percentage.
+Caveats: Digital text and table pages are controlled renders of independently labelled public HF content. Tables have regular borders, bounded text, at most 12 body rows and six columns; there are no merged cells, multipage layouts or chart tests. Exact cell multiset F1 ignores row/column position and spans; it is not TEDS. Tesseract returns flat text and therefore scores zero structured cell F1, even when it recovers table words. Table NES is also retained in the raw CSV. FUNSD annotation order is counted as truth, so scan NES penalizes reading-order disagreement as well as OCR errors. Two table cells containing literal escaped line-break sequences were split within long tokens by rendering; all three structured engines counted the resulting whitespace differences as exact-cell misses. Lost fields are exact normalized table cells for tables and token occurrences elsewhere; see `results/lost_fields.csv`, not a pooled field percentage.
 
 Latency includes PDF rendering but excludes imports, initialization and model downloads; cold startup/warmup lines are in the logs. One serial pass, two-thread settings, one VM, no repeated timing trials. Memory is sampled process-tree host RSS; zero samples on fast pages are missing, and process lifetime high-water RSS is also saved. Device memory is separate in nvidia-smi logs. PyMuPDF4LLM 1.28.2 used RapidOCR, unlike the source's Tesseract-backed version. This experiment evaluates extraction, not RAG retrieval or answer correctness. No LLM was served: input tokens 0, output tokens 0.
 
@@ -85,7 +92,9 @@ There is an especially important detail in the table column. Tesseract produces 
 
 The fixed policy stayed unchanged: PyMuPDF for digital text, Docling for tables, Tesseract for scans. Its composite score was {pct(s['router_accuracy'])}, against {pct(s['best_single_accuracy'])} for {best}. The first prediction received verdict {s['H1']}. The joint accuracy-and-speed prediction received verdict {s['H2']} under the committed decision rules.
 
-I did not replace the route choices with whichever engines looked best on confirmation. Doing that would turn the test pages into training data for the policy. Any improved mapping suggested by these results needs a new validation set before it earns a confirmatory claim.
+{reason}
+
+The reason is visible in the type breakdown. PyMuPDF4LLM tied the leaders on digital text and regular tables, then led scans at 60.6% normalized edit similarity, against 54.4% for Docling and 50.4% for Tesseract. Sending regular tables to Docling added warm time without improving cell recovery. The source's OCR ranking did not transfer to these forms. Even the leading scan result leaves plenty of extraction errors: PyMuPDF4LLM missed 1,299 of 4,772 reference token occurrences.\n\nI did not replace the route choices with whichever engines looked best on confirmation. Doing that would turn the test pages into training data for the policy. Any improved mapping suggested by these results needs a new validation set before it earns a confirmatory claim.
 
 ![Accuracy and extraction latency](figures/accuracy_latency.png)
 
@@ -103,7 +112,7 @@ Version details mattered too. This PyMuPDF4LLM installation logged RapidOCR, whi
 
 The policy also assumes somebody already knows the page type. No classifier was timed, and no classification mistakes were injected. Even a successful result here would be an upper bound on a deployed router with those additional costs.
 
-My practical takeaway is to validate extraction choices against the information your application needs. Keep independent labels, freeze the policy before testing it, and preserve the misses alongside the wins. All parsed text and cell outputs are retained for the next experiment, where the consequences downstream can be tested directly.
+The provisional mapping suggested by these pages is PyMuPDF for digital text and regular tables, and PyMuPDF4LLM for scans. It matches the observed best-single composite and saves some warm time by using the lightweight reader where accuracy ties. That mapping was selected after seeing confirmation results. It is a candidate for a new test, not evidence that the original routing prediction succeeded.\n\nMy practical takeaway is to validate extraction choices against the information your application needs. Keep independent labels, freeze the policy before testing it, and preserve the misses alongside the wins. All parsed text and cell outputs are retained for the next experiment, where the consequences downstream can be tested directly.
 
 {time_line}
 '''

@@ -1,0 +1,1 @@
+{"id": "confirm_scan_015", "split": "confirm", "type": "scan", "engine": "tesseract", "accuracy": 0.4151096669374492, "nes": 0.4151096669374492, "cell_f1": null, "lost_fields": 112, "total_fields": 204, "latency_s": 2.897007107000036, "peak_rss_mb": 251.1640625, "highwater_mb": 141.19921875, "error": null}

@@ -1,0 +1,24 @@
+Pos No Driver Team Laps Time/Retired
+1 26 Paul Tracy Team KOOL Green 225 1:48:49.169
+2 99 Greg Moore Forsythe Racing 225 +5.880
+
+3 5 Gil de Ferran Walker Racing 225 +6.456
+
+4 12 Jimmy Vasser Chip Ganassi Racing 225 +7.937
+
+5 40 Adrian Fernandez Patrick Racing 225 +9.929
+
+6 11 Christian Fittipaldi Newman-Haas Racing 225 +11.251
+
+7 27 Dario Franchitti Team KOOL Green 225 +12.578
+
+8 17 Mauricio Gugelmin PacWest Racing 225 +15,.223
+
+9 33 Patrick Carpentier* Forsythe Racing 224 +1 Lap
+
+10 4 Juan Pablo Montoya* Chip Ganassi Racing 224 +1 Lap
+
+11 25 Cristiano da Matta Arciero-Wells Racing 224 +1 Lap
+
+12 18 Roberto Moreno PacWest Racing 223 +2 Laps
+

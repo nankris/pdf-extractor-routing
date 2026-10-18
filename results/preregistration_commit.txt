@@ -1,0 +1,7 @@
+commit 4b59cf0e0d61ed8ba6afeb97fd93b687e346c426
+Author:     Hari Experiment Runner <experiment@local.invalid>
+AuthorDate: Sun Oct 18 06:16:47 2026 +0000
+Commit:     Hari Experiment Runner <experiment@local.invalid>
+CommitDate: Sun Oct 18 06:16:47 2026 +0000
+
+    Preregister PDF routing hypotheses, metrics, margins and fresh datasets

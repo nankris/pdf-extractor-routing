@@ -1,0 +1,48 @@
+Sun Oct 18 07:11:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |
+| N/A   69C    P8             19W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+RESULT tesseract_confirm_digital_022 accuracy 1.0 seconds 0.941 RSS_MB 261.9 error None
+RESULT tesseract_confirm_digital_023 accuracy 0.9952 seconds 1.184 RSS_MB 264.4 error None
+RESULT tesseract_confirm_digital_024 accuracy 1.0 seconds 1.044 RSS_MB 263.2 error None
+RESULT tesseract_confirm_digital_025 accuracy 1.0 seconds 0.934 RSS_MB 264.8 error None
+RESULT tesseract_confirm_digital_026 accuracy 1.0 seconds 1.19 RSS_MB 264.1 error None
+RESULT tesseract_confirm_digital_027 accuracy 1.0 seconds 1.17 RSS_MB 263.8 error None
+RESULT tesseract_confirm_digital_028 accuracy 1.0 seconds 1.021 RSS_MB 262.7 error None
+RESULT tesseract_confirm_digital_029 accuracy 1.0 seconds 1.022 RSS_MB 263.1 error None
+RESULT tesseract_confirm_table_000 accuracy 0.0 seconds 1.473 RSS_MB 266.0 error None
+RESULT tesseract_confirm_table_001 accuracy 0.0 seconds 1.312 RSS_MB 266.1 error None
+RESULT tesseract_confirm_table_002 accuracy 0.0 seconds 1.294 RSS_MB 266.0 error None
+RESULT tesseract_confirm_table_003 accuracy 0.0 seconds 1.239 RSS_MB 266.0 error None
+RESULT tesseract_confirm_table_004 accuracy 0.0 seconds 1.18 RSS_MB 266.0 error None
+RESULT tesseract_confirm_table_005 accuracy 0.0 seconds 1.907 RSS_MB 265.9 error None
+RESULT tesseract_confirm_table_006 accuracy 0.0 seconds 1.428 RSS_MB 266.1 error None
+RESULT tesseract_confirm_table_007 accuracy 0.0 seconds 1.185 RSS_MB 265.8 error None
+RESULT tesseract_confirm_table_008 accuracy 0.0 seconds 1.32 RSS_MB 266.0 error None
+RESULT tesseract_confirm_table_009 accuracy 0.0 seconds 1.318 RSS_MB 266.0 error None
+RESULT tesseract_confirm_table_010 accuracy 0.0 seconds 1.274 RSS_MB 266.0 error None
+RESULT tesseract_confirm_table_011 accuracy 0.0 seconds 1.653 RSS_MB 266.1 error None
+RESULT tesseract_confirm_table_012 accuracy 0.0 seconds 1.323 RSS_MB 266.2 error None
+RESULT tesseract_confirm_table_013 accuracy 0.0 seconds 1.43 RSS_MB 266.0 error None
+RECORD_COUNTS 60 314
+   4459       09:33 bash launch.sh
+   6342       07:34 python3 scripts/run.py confirm
+   9358       00:52 /usr/bin/python3 /content/exp131/scripts/run.py tesseract confirm
+CompletedProcess(args=['tar', '-czf', '/content/checkpoint131.tar.gz', '-C', 
+'/content/exp131', 'results', 'run.log'], returncode=0)

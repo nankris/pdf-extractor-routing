@@ -1,0 +1,14 @@
+Year IBM Model Number Name Processor Bus HD Interface
+1987 8525-001 Model 25 8 MHz Intel 8086 ISA 8 bit
+1987 8525-004 Model 25 8 MHz Intel 8086 ISA 8 bit
+1987 8525-G01 Model 25 8 MHz Intel 8086 ISA 8 bit
+1987 8525-G04 Model 25 8 MHz Intel 8086 ISA 8 bit
+8525-101 Model 25 8 MHz Intel 8086 ISA 8 bit
+8525-104 Model 25 8 MHz Intel 8086 ISA 8 bit
+1988 8525-L01 Model 25 8 MHz Intel 8086 ISA 8 bit
+1988 8525-L04 Model 25 8 MHz Intel 8086 ISA 8 bit
+1987 8525-C02 Model 25 Collegiate 8 MHz Intel 8086 ISA 8 bit
+1987 8525-C05 Model 25 Collegiate 8 MHz Intel 8086 ISA 8 bit
+1987 8525-K02 Model 25 Collegiate 8 MHz Intel 8086 ISA 8 bit
+1987 8525-K05 Model 25 Collegiate 8 MHz Intel 8086 ISA 8 bit
+

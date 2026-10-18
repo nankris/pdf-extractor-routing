@@ -13,3 +13,7 @@ All paths are relative to the experiment root. Use a Colab L4 for extraction. No
 `route.py` implements the preregistered mapping. It requires a caller-supplied type. It does not implement or evaluate automatic classification.
 
 `source_text_metric.py` is copied unchanged from the source repository, with its MIT license in `SOURCE_LICENSE`. `remote.py` was an unsuccessful SSH transport fallback; the notebook CLI was used for actual transfers and job launches.
+
+After analysis, `python scripts/report.py` builds writeup.md and a 900-1,300-word blog.md from summary.json and timing.json. Re-run after finalizing timing. The word-count and no-em-dash checks are built into that script.
+
+For experiment 132, start with `results/parsed_index.csv`: each row identifies its input page, split, type, engine, text and structured-cell path, and whether it belongs to the preregistered route. The corpus manifest supplies independent truth and PDF paths. Empty `.txt` files are meaningful empty extraction outputs and must not be discarded silently.

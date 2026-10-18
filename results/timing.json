@@ -7,9 +7,29 @@
     "writeup": 20
   },
   "start_ist": "2026-10-18T11:45:22.536521+05:30",
-  "GPU": "NVIDIA L4 (requested)",
+  "GPU": "NVIDIA L4, 23034 MiB reported by nvidia-smi",
   "setup_check_ist": "2026-10-18T11:51:29.300684+05:30",
   "resume_ist": "2026-10-18T12:32:56.576908+05:30",
   "resume_notes": "No active b8-131 session at resume; 30 pilot records recovered, confirmation not started. Earlier allocation consumed up to 1.44 CU by account balance; concurrent unrelated allocation means final account balance is only a conservative bound.",
-  "resume_gpu_start_utc": "2026-10-18T07:01:00+00:00"
+  "resume_gpu_start_utc": "2026-10-18T07:01:00+00:00",
+  "end_ist": "2026-10-18T12:48:00.844806+05:30",
+  "actual_minutes": 62.64,
+  "per_stage_minutes": {
+    "setup": 45.52,
+    "GPU_run": 12.37,
+    "eval": 1.25,
+    "writeup": 3.5
+  },
+  "stage_notes": "Approximate stage wall-time allocation from CLI logs: first setup 06:15:22-06:21:39 UTC; saved pilot 06:21:39-06:22:58; interruption/recovery 06:22:58-07:02:12 assigned to setup; resumed detached launch 07:02:12 to FINISHED 07:13:15 assigned to GPU run; evaluation through approximately 07:14:30; final reporting thereafter. Reporting drafted during GPU work is counted in that overlapping GPU stage. Earlier VM work beyond saved logs cannot be timed exactly.",
+  "CU_report": "<=2.07 (conservative observed account-debit bound)",
+  "resource_accounting": {
+    "initial_balance_CU": 133.25,
+    "resume_balance_CU": 131.81,
+    "final_balance_CU": 131.18,
+    "observed_account_debit_CU": 2.07,
+    "hard_cap_CU": 6,
+    "per_session_rate_CU_per_hour": 1.54,
+    "session_time_upper_estimate_CU": 1.472,
+    "notes": "Account balances include a concurrent unrelated session. Exact per-experiment meter unavailable. Old allocation termination time is unknown; using its logged pruning time bounds its lifetime. New session explicitly stopped at 07:13:53 UTC. Observed total account debit conservatively includes other work and stays far below cap."
+  }
 }

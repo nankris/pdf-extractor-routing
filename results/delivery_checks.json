@@ -1,0 +1,14 @@
+{
+  "all_input_hashes_and_outputs": "PASS; see audit.txt",
+  "preregistration_preserved": true,
+  "engine_page_runs": 420,
+  "fresh_confirmation_pages": 90,
+  "parsed_text_files": 420,
+  "publication_pngs_including_table": 4,
+  "png_dpi": 150,
+  "blog_words": 1216,
+  "blog_no_em_dash": true,
+  "session_stopped": "[colab] Stopping session 'b8-131'...\n[colab] Session terminated.",
+  "H1": "DISPROVEN",
+  "H2": "DISPROVEN"
+}

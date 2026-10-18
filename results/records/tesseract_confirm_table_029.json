@@ -1,0 +1,1 @@
+{"id": "confirm_table_029", "split": "confirm", "type": "table", "engine": "tesseract", "accuracy": 0.0, "nes": 0.9881656804733728, "cell_f1": 0.0, "lost_fields": 78, "total_fields": 78, "latency_s": 1.2621869139998125, "peak_rss_mb": 266.25390625, "highwater_mb": 140.94921875, "error": null}

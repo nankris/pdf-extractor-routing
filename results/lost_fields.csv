@@ -1,0 +1,13 @@
+type,engine,lost_fields,total_fields
+digital,docling,2,1245
+digital,pymupdf,0,1245
+digital,pymupdf4llm,0,1245
+digital,tesseract,3,1245
+scan,docling,1526,4772
+scan,pymupdf,4772,4772
+scan,pymupdf4llm,1299,4772
+scan,tesseract,2090,4772
+table,docling,2,1798
+table,pymupdf,2,1798
+table,pymupdf4llm,2,1798
+table,tesseract,1798,1798

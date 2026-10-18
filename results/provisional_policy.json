@@ -1,0 +1,23 @@
+[
+  {
+    "type": "digital",
+    "engine": "pymupdf",
+    "accuracy": 1.0,
+    "latency_s": 0.010883956899988334,
+    "status": "EXPLORATORY: selected on confirmation; requires fresh validation"
+  },
+  {
+    "type": "table",
+    "engine": "pymupdf",
+    "accuracy": 0.9991452991452991,
+    "latency_s": 0.041574046133329524,
+    "status": "EXPLORATORY: selected on confirmation; requires fresh validation"
+  },
+  {
+    "type": "scan",
+    "engine": "pymupdf4llm",
+    "accuracy": 0.6057638773973688,
+    "latency_s": 1.6764680902666895,
+    "status": "EXPLORATORY: selected on confirmation; requires fresh validation"
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "n_per_type": 30,
+  "pilot_pages": 15,
+  "bootstrap_resamples": 10000,
+  "best_single": "pymupdf4llm",
+  "H1": "DISPROVEN",
+  "H2": "DISPROVEN",
+  "H1_deficits": [
+    0.6057638773973688,
+    0.0,
+    0.06165634317667135,
+    0.9991452991452991
+  ],
+  "H1_adjusted_ci": [
+    [
+      0.5282009014437304,
+      0.0,
+      0.01685574838041873,
+      0.9965811965811966
+    ],
+    [
+      0.6806427635460366,
+      0.0,
+      0.11139413407170785,
+      1.0
+    ]
+  ],
+  "router_accuracy": 0.8345254480145124,
+  "router_accuracy_ci": [
+    0.8156680215387175,
+    0.8544786995234606
+  ],
+  "best_single_accuracy": 0.8683030588475559,
+  "accuracy_gain": -0.033777610833043425,
+  "accuracy_gain_ci": [
+    -0.0512236632670335,
+    -0.01816795068635698
+  ],
+  "router_latency_s": 1.5776402154110984,
+  "router_latency_ci": [
+    1.4291173273041575,
+    1.7229135377391596
+  ],
+  "best_single_latency_s": 0.6578164020555631,
+  "latency_reduction": -1.398298690153125,
+  "latency_reduction_ci": [
+    -1.6565764319828502,
+    -1.153713982644762
+  ],
+  "errors": [],
+  "engines": [
+    {
+      "engine": "pymupdf",
+      "accuracy": 0.6663817663817664,
+      "accuracy_ci": [
+        0.6658119658119658,
+        0.6666666666666666
+      ],
+      "latency_s": 0.017867319155549115,
+      "latency_ci": [
+        0.015811037882502824,
+        0.020098186975540795
+      ],
+      "peak_rss_mb": 62.75390625,
+      "digital": 1.0,
+      "digital_ci": [
+        1.0,
+        1.0
+      ],
+      "table": 0.9991452991452991,
+      "table_ci": [
+        0.9974358974358974,
+        1.0
+      ],
+      "scan": 0.0,
+      "scan_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "engine": "pymupdf4llm",
+      "accuracy": 0.8683030588475559,
+      "accuracy_ci": [
+        0.8482681675217323,
+        0.8883112743946115
+      ],
+      "latency_s": 0.6578164020555631,
+      "latency_ci": [
+        0.6133872215024931,
+        0.7025953256125148
+      ],
+      "peak_rss_mb": 981.09375,
+      "digital": 1.0,
+      "digital_ci": [
+        1.0,
+        1.0
+      ],
+      "table": 0.9991452991452991,
+      "table_ci": [
+        0.9974358974358974,
+        1.0
+      ],
+      "scan": 0.6057638773973688,
+      "scan_ci": [
+        0.5457041267024962,
+        0.6657807558743319
+      ]
+    },
+    {
+      "engine": "docling",
+      "accuracy": 0.8473694470781267,
+      "accuracy_ci": [
+        0.8263363343082416,
+        0.8679722903081675
+      ],
+      "latency_s": 3.558181092188885,
+      "latency_ci": [
+        3.100023814404997,
+        4.036004875696389
+      ],
+      "peak_rss_mb": 3160.4921875,
+      "digital": 0.9988555078683834,
+      "digital_ci": [
+        0.9965665236051502,
+        1.0
+      ],
+      "table": 0.9991452991452991,
+      "table_ci": [
+        0.9974358974358974,
+        1.0
+      ],
+      "scan": 0.5441075342206975,
+      "scan_ci": [
+        0.481157178539147,
+        0.6052918015001008
+      ]
+    },
+    {
+      "engine": "tesseract",
+      "accuracy": 0.5014005694304987,
+      "accuracy_ci": [
+        0.48260490896001085,
+        0.5215374414508792
+      ],
+      "latency_s": 1.5608561029110963,
+      "latency_ci": [
+        1.4917923825088817,
+        1.6331849644163838
+      ],
+      "peak_rss_mb": 266.71484375,
+      "digital": 0.9997706633932578,
+      "digital_ci": [
+        0.9993802961907023,
+        1.0
+      ],
+      "table": 0.0,
+      "table_ci": [
+        0.0,
+        0.0
+      ],
+      "scan": 0.5044310448982383,
+      "scan_ci": [
+        0.44797828323842676,
+        0.5647483880190781
+      ]
+    }
+  ],
+  "routing_policy": [
+    {
+      "type": "digital",
+      "engine": "pymupdf",
+      "accuracy": 1.0,
+      "accuracy_ci": [
+        1.0,
+        1.0
+      ],
+      "latency_s": 0.010883956899988334,
+      "latency_ci": [
+        0.009347241892470113,
+        0.012470206288295456
+      ]
+    },
+    {
+      "type": "table",
+      "engine": "docling",
+      "accuracy": 0.9991452991452991,
+      "accuracy_ci": [
+        0.9974358974358974,
+        1.0
+      ],
+      "latency_s": 2.560741201766662,
+      "latency_ci": [
+        2.1530455783974847,
+        2.950419816795005
+      ]
+    },
+    {
+      "type": "scan",
+      "engine": "tesseract",
+      "accuracy": 0.5044310448982383,
+      "accuracy_ci": [
+        0.44797828323842676,
+        0.5647483880190781
+      ],
+      "latency_s": 2.161295487566645,
+      "latency_ci": [
+        1.9756743053824561,
+        2.362344468630803
+      ]
+    }
+  ],
+  "provisional_policy": [
+    {
+      "type": "digital",
+      "engine": "pymupdf",
+      "accuracy": 1.0,
+      "latency_s": 0.010883956899988334,
+      "status": "EXPLORATORY: selected on confirmation; requires fresh validation"
+    },
+    {
+      "type": "table",
+      "engine": "pymupdf",
+      "accuracy": 0.9991452991452991,
+      "latency_s": 0.041574046133329524,
+      "status": "EXPLORATORY: selected on confirmation; requires fresh validation"
+    },
+    {
+      "type": "scan",
+      "engine": "pymupdf4llm",
+      "accuracy": 0.6057638773973688,
+      "latency_s": 1.6764680902666895,
+      "status": "EXPLORATORY: selected on confirmation; requires fresh validation"
+    }
+  ],
+  "provisional_accuracy": 0.8683030588475559,
+  "provisional_latency_s": 0.5763086977666692
+}

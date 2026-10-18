@@ -1,0 +1,1 @@
+{"id": "confirm_digital_009", "split": "confirm", "type": "digital", "engine": "tesseract", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 22, "latency_s": 0.9739587130000018, "peak_rss_mb": 261.9921875, "highwater_mb": 140.69921875, "error": null}
