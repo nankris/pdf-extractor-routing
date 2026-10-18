@@ -66,8 +66,9 @@ def worker(engine,split):
      texts.append(subprocess.check_output(['tesseract',str(tmp),'stdout','-l','eng','--psm','3'],stderr=subprocess.DEVNULL,timeout=110).decode());tmp.unlink()
     text='\n'.join(texts)
   except Exception as e:err=repr(e);traceback.print_exc()
-  finally:signal.alarm(0);running[0]=False;t.join()
-  elapsed=time.perf_counter()-begin
+  finally:
+   elapsed=time.perf_counter()-begin
+   signal.alarm(0);running[0]=False;t.join()
   # Persist parsed text BEFORE score so downstream runs have originals even on scoring failure.
   (OUT/'parsed'/f'{key}.txt').write_text(text)
   (OUT/'parsed'/f'{key}.cells.json').write_text(json.dumps(cells))
