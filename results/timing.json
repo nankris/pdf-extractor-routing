@@ -1,0 +1,11 @@
+{
+  "estimated_minutes": 100,
+  "plan_minutes": {
+    "setup": 25,
+    "GPU_run": 45,
+    "eval": 10,
+    "writeup": 20
+  },
+  "start_ist": "2026-10-18T11:45:22.536521+05:30",
+  "GPU": "NVIDIA L4 (requested)"
+}
