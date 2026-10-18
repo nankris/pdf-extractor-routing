@@ -1,0 +1,1 @@
+{"id": "pilot_table_000", "split": "pilot", "type": "table", "engine": "docling", "accuracy": 1.0, "nes": 1.0, "cell_f1": 1.0, "lost_fields": 0, "total_fields": 48, "latency_s": 0.8559143459999632, "peak_rss_mb": 2541.9375, "highwater_mb": 2890.45703125, "error": null}

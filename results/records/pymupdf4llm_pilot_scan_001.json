@@ -1,0 +1,1 @@
+{"id": "pilot_scan_001", "split": "pilot", "type": "scan", "engine": "pymupdf4llm", "accuracy": 0.9972862957937585, "nes": 0.9972862957937585, "cell_f1": null, "lost_fields": 2, "total_fields": 103, "latency_s": 1.433582751999893, "peak_rss_mb": 745.6953125, "highwater_mb": 786.88671875, "error": null}

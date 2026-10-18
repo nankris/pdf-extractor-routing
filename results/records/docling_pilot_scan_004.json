@@ -1,0 +1,1 @@
+{"id": "pilot_scan_004", "split": "pilot", "type": "scan", "engine": "docling", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 31, "latency_s": 4.034145269999954, "peak_rss_mb": 2860.18359375, "highwater_mb": 2890.45703125, "error": null}

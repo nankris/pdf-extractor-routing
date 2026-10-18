@@ -1,0 +1,1 @@
+{"id": "confirm_digital_013", "split": "confirm", "type": "digital", "engine": "pymupdf4llm", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 48, "latency_s": 0.09517227299988917, "peak_rss_mb": 313.91796875, "highwater_mb": 422.6953125, "error": null}

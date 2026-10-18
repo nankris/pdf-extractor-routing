@@ -7,5 +7,9 @@
     "writeup": 20
   },
   "start_ist": "2026-10-18T11:45:22.536521+05:30",
-  "GPU": "NVIDIA L4 (requested)"
+  "GPU": "NVIDIA L4 (requested)",
+  "setup_check_ist": "2026-10-18T11:51:29.300684+05:30",
+  "resume_ist": "2026-10-18T12:32:56.576908+05:30",
+  "resume_notes": "No active b8-131 session at resume; 30 pilot records recovered, confirmation not started. Earlier allocation consumed up to 1.44 CU by account balance; concurrent unrelated allocation means final account balance is only a conservative bound.",
+  "resume_gpu_start_utc": "2026-10-18T07:01:00+00:00"
 }

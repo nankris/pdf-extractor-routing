@@ -1,0 +1,1 @@
+{"id": "pilot_digital_001", "split": "pilot", "type": "digital", "engine": "docling", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 48, "latency_s": 0.0669053530000383, "peak_rss_mb": 2385.4609375, "highwater_mb": 2591.71484375, "error": null}

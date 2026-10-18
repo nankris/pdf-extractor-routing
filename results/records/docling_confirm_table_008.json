@@ -1,0 +1,1 @@
+{"id": "confirm_table_008", "split": "confirm", "type": "table", "engine": "docling", "accuracy": 1.0, "nes": 1.0, "cell_f1": 1.0, "lost_fields": 0, "total_fields": 33, "latency_s": 2.8485896790000425, "peak_rss_mb": 2818.265625, "highwater_mb": 2852.32421875, "error": null}

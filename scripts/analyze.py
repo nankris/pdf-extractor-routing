@@ -5,7 +5,12 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 ROOT=Path(__file__).resolve().parent.parent;O=ROOT/'results';F=ROOT/'figures';F.mkdir(exist_ok=True)
-df=pd.DataFrame([json.loads(x.read_text()) for x in sorted((O/'records').glob('*.json'))]);df.to_csv(O/'raw_metrics.csv',index=False);d=df[df.split=='confirm']
+df=pd.DataFrame([json.loads(x.read_text()) for x in sorted((O/'records').glob('*.json'))]);df['rss_sample_missing']=df.peak_rss_mb.eq(0);df.to_csv(O/'raw_metrics.csv',index=False);d=df[df.split=='confirm'].copy();d.loc[d.peak_rss_mb.eq(0),'peak_rss_mb']=np.nan
+index=df[['id','split','type','engine']].copy()
+index['text_path']=['results/parsed/'+e+'_'+i+'.txt' for e,i in zip(index.engine,index.id)]
+index['cells_path']=['results/parsed/'+e+'_'+i+'.cells.json' for e,i in zip(index.engine,index.id)]
+index['preregistered_router_choice']=[e=={'digital':'pymupdf','table':'docling','scan':'tesseract'}[t] for e,t in zip(index.engine,index.type)]
+index.to_csv(O/'parsed_index.csv',index=False)
 engines=['pymupdf','pymupdf4llm','docling','tesseract'];types=['digital','table','scan'];labels=['PyMuPDF','PyMuPDF4LLM','Docling','Tesseract'];route=[0,2,3];rng=np.random.default_rng(131);B=10000
 assert len(d)==360,len(d)
 arr={m:np.array([d[d.type==t].pivot(index='id',columns='engine',values=m)[engines].values for t in types]) for m in ['accuracy','latency_s','peak_rss_mb','nes']}
@@ -24,7 +29,9 @@ for e,name in enumerate(engines):
  for t,typ in enumerate(types):row[typ]=float(a[t,e]);row[typ+'_ci']=ci(boot['accuracy'][t,:,e])
  rows.append(row)
 summary['engines']=rows
-summary['routing_policy']=[dict(type=t,engine=engines[route[i]],accuracy=float(a[i,route[i]]),accuracy_ci=ci(boot['accuracy'][i,:,route[i]]),latency_s=float(arr['latency_s'][i,:,route[i]].mean())) for i,t in enumerate(types)]
+summary['routing_policy']=[dict(type=t,engine=engines[route[i]],accuracy=float(a[i,route[i]]),accuracy_ci=ci(boot['accuracy'][i,:,route[i]]),latency_s=float(arr['latency_s'][i,:,route[i]].mean()),latency_ci=ci(boot['latency_s'][i,:,route[i]])) for i,t in enumerate(types)]
+d.groupby(['type','engine'])[['accuracy','nes','cell_f1','latency_s','peak_rss_mb','lost_fields','total_fields']].mean().to_csv(O/'per_type_metrics.csv')
+d.groupby(['type','engine'])[['lost_fields','total_fields']].sum().to_csv(O/'lost_fields.csv')
 (O/'summary.json').write_text(json.dumps(summary,indent=2));pd.DataFrame(rows).to_csv(O/'summary.csv',index=False)
 plt.rcParams.update({'font.size':12,'axes.titlesize':16,'axes.labelsize':13,'figure.dpi':150,'savefig.dpi':150})
 colors=['#0072B2','#E69F00','#009E73','#CC79A7']

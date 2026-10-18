@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/hraju115/pdf-extraction-benchmark",
+  "commit": "0c8e799434015562b9ce3322d88b3a2495c49d2b",
+  "reused_file": "benchmarks/pdf_extraction/metrics/text.py",
+  "local_copy": "scripts/source_text_metric.py",
+  "license": "MIT; scripts/SOURCE_LICENSE",
+  "corpus_reuse": false,
+  "reason": "Independent HF labels and sufficient distinct items required"
+}

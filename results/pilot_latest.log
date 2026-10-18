@@ -1,0 +1,189 @@
+{'pymupdf': '1.28.2', 'pymupdf4llm': '1.28.2', 'docling': '2.140.0', 'pdf2image': '1.17.0', 'rapidfuzz': '3.14.6', 'rapidocr': '3.10.0', 'torch': '2.11.0+cu130'}
+Sun Oct 18 06:21:39 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |
+| N/A   37C    P8             12W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+STARTUP_AND_WARMUP pymupdf 0.08107864099997641
+RESULT pymupdf_pilot_digital_000 accuracy 1.0 seconds 0.039 RSS_MB 58.2 error None
+RESULT pymupdf_pilot_scan_000 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_001 accuracy 1.0 seconds 0.038 RSS_MB 58.8 error None
+RESULT pymupdf_pilot_scan_001 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_002 accuracy 1.0 seconds 0.036 RSS_MB 58.8 error None
+RESULT pymupdf_pilot_scan_002 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_003 accuracy 1.0 seconds 0.013 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_scan_003 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_004 accuracy 1.0 seconds 0.009 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_scan_004 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_table_000 accuracy 1.0 seconds 0.056 RSS_MB 59.2 error None
+RESULT pymupdf_pilot_table_001 accuracy 1.0 seconds 0.077 RSS_MB 60.3 error None
+RESULT pymupdf_pilot_table_002 accuracy 1.0 seconds 0.1 RSS_MB 61.3 error None
+RESULT pymupdf_pilot_table_003 accuracy 1.0 seconds 0.081 RSS_MB 61.5 error None
+RESULT pymupdf_pilot_table_004 accuracy 1.0 seconds 0.091 RSS_MB 61.5 error None
+WORKER_EXIT pymupdf 0
+rapidocr_api using backend: rapidocr
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+STARTUP_AND_WARMUP pymupdf4llm 1.8862817899999982
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_digital_000 accuracy 1.0 seconds 0.106 RSS_MB 340.2 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_000 accuracy 0.8329 seconds 2.151 RSS_MB 571.4 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_001 accuracy 1.0 seconds 0.105 RSS_MB 508.9 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_001 accuracy 0.9973 seconds 1.434 RSS_MB 745.7 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_002 accuracy 1.0 seconds 0.107 RSS_MB 469.5 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_002 accuracy 0.9934 seconds 1.393 RSS_MB 756.2 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_003 accuracy 1.0 seconds 0.107 RSS_MB 488.4 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_003 accuracy 1.0 seconds 1.069 RSS_MB 829.0 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_004 accuracy 1.0 seconds 0.106 RSS_MB 536.5 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_004 accuracy 1.0 seconds 1.119 RSS_MB 806.9 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_table_000 accuracy 1.0 seconds 0.186 RSS_MB 621.8 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_001 accuracy 1.0 seconds 0.195 RSS_MB 622.2 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_002 accuracy 1.0 seconds 0.237 RSS_MB 622.4 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_003 accuracy 1.0 seconds 0.192 RSS_MB 622.6 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_004 accuracy 1.0 seconds 0.205 RSS_MB 622.6 error None
+WORKER_EXIT pymupdf4llm 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights:  80%|███████▉  | 613/770 [00:00<00:00, 6127.22it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 5911.83it/s]
+STARTUP_AND_WARMUP docling 33.28425392600002
+RESULT docling_pilot_digital_000 accuracy 1.0 seconds 0.089 RSS_MB 2212.4 error None
+[32m[INFO] 2026-10-18 06:22:25,497 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-10-18 06:22:26,568 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.13/dist-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-10-18 06:22:26,569 [RapidOCR] main.py:63: Using /usr/local/lib/python3.13/dist-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[33m[WARNING] 2026-10-18 06:22:26,569 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[32m[INFO] 2026-10-18 06:22:26,569 [RapidOCR] provider_config.py:203: If you want to use CUDAExecutionProvider acceleration, you must do:(For reference only) If you want to use GPU acceleration, you must do:[0m
+[32m[INFO] 2026-10-18 06:22:26,570 [RapidOCR] provider_config.py:203: First, uninstall all onnxruntime packages in current environment.[0m
+[32m[INFO] 2026-10-18 06:22:26,570 [RapidOCR] provider_config.py:203: Second, install onnxruntime-gpu by `pip install onnxruntime-gpu`.[0m
+[32m[INFO] 2026-10-18 06:22:26,570 [RapidOCR] provider_config.py:203: Note the onnxruntime-gpu version must match your cuda and cudnn version.[0m
+[32m[INFO] 2026-10-18 06:22:26,570 [RapidOCR] provider_config.py:203: You can refer this link: https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html[0m
+[32m[INFO] 2026-10-18 06:22:26,570 [RapidOCR] provider_config.py:203: Third, ensure CUDAExecutionProvider is in available providers list. e.g. ['CUDAExecutionProvider', 'CPUExecutionProvider'][0m
+[33m[WARNING] 2026-10-18 06:22:26,634 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[32m[INFO] 2026-10-18 06:22:26,634 [RapidOCR] provider_config.py:203: If you want to use CUDAExecutionProvider acceleration, you must do:(For reference only) If you want to use GPU acceleration, you must do:[0m
+[32m[INFO] 2026-10-18 06:22:26,634 [RapidOCR] provider_config.py:203: First, uninstall all onnxruntime packages in current environment.[0m
+[32m[INFO] 2026-10-18 06:22:26,634 [RapidOCR] provider_config.py:203: Second, install onnxruntime-gpu by `pip install onnxruntime-gpu`.[0m
+[32m[INFO] 2026-10-18 06:22:26,634 [RapidOCR] provider_config.py:203: Note the onnxruntime-gpu version must match your cuda and cudnn version.[0m
+[32m[INFO] 2026-10-18 06:22:26,634 [RapidOCR] provider_config.py:203: You can refer this link: https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html[0m
+[32m[INFO] 2026-10-18 06:22:26,634 [RapidOCR] provider_config.py:203: Third, ensure CUDAExecutionProvider is in available providers list. e.g. ['CUDAExecutionProvider', 'CPUExecutionProvider'][0m
+[32m[INFO] 2026-10-18 06:22:27,732 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-10-18 06:22:27,734 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.13/dist-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-10-18 06:22:27,735 [RapidOCR] main.py:63: Using /usr/local/lib/python3.13/dist-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[33m[WARNING] 2026-10-18 06:22:27,735 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[32m[INFO] 2026-10-18 06:22:27,735 [RapidOCR] provider_config.py:203: If you want to use CUDAExecutionProvider acceleration, you must do:(For reference only) If you want to use GPU acceleration, you must do:[0m
+[32m[INFO] 2026-10-18 06:22:27,735 [RapidOCR] provider_config.py:203: First, uninstall all onnxruntime packages in current environment.[0m
+[32m[INFO] 2026-10-18 06:22:27,735 [RapidOCR] provider_config.py:203: Second, install onnxruntime-gpu by `pip install onnxruntime-gpu`.[0m
+[32m[INFO] 2026-10-18 06:22:27,735 [RapidOCR] provider_config.py:203: Note the onnxruntime-gpu version must match your cuda and cudnn version.[0m
+[32m[INFO] 2026-10-18 06:22:27,736 [RapidOCR] provider_config.py:203: You can refer this link: https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html[0m
+[32m[INFO] 2026-10-18 06:22:27,736 [RapidOCR] provider_config.py:203: Third, ensure CUDAExecutionProvider is in available providers list. e.g. ['CUDAExecutionProvider', 'CPUExecutionProvider'][0m
+[33m[WARNING] 2026-10-18 06:22:27,798 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[32m[INFO] 2026-10-18 06:22:27,799 [RapidOCR] provider_config.py:203: If you want to use CUDAExecutionProvider acceleration, you must do:(For reference only) If you want to use GPU acceleration, you must do:[0m
+[32m[INFO] 2026-10-18 06:22:27,799 [RapidOCR] provider_config.py:203: First, uninstall all onnxruntime packages in current environment.[0m
+[32m[INFO] 2026-10-18 06:22:27,799 [RapidOCR] provider_config.py:203: Second, install onnxruntime-gpu by `pip install onnxruntime-gpu`.[0m
+[32m[INFO] 2026-10-18 06:22:27,799 [RapidOCR] provider_config.py:203: Note the onnxruntime-gpu version must match your cuda and cudnn version.[0m
+[32m[INFO] 2026-10-18 06:22:27,799 [RapidOCR] provider_config.py:203: You can refer this link: https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html[0m
+[32m[INFO] 2026-10-18 06:22:27,799 [RapidOCR] provider_config.py:203: Third, ensure CUDAExecutionProvider is in available providers list. e.g. ['CUDAExecutionProvider', 'CPUExecutionProvider'][0m
+[32m[INFO] 2026-10-18 06:22:27,815 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-10-18 06:22:27,876 [RapidOCR] download_file.py:60: File exists and is valid: /usr/local/lib/python3.13/dist-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-10-18 06:22:27,877 [RapidOCR] main.py:63: Using /usr/local/lib/python3.13/dist-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[33m[WARNING] 2026-10-18 06:22:27,877 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[32m[INFO] 2026-10-18 06:22:27,877 [RapidOCR] provider_config.py:203: If you want to use CUDAExecutionProvider acceleration, you must do:(For reference only) If you want to use GPU acceleration, you must do:[0m
+[32m[INFO] 2026-10-18 06:22:27,877 [RapidOCR] provider_config.py:203: First, uninstall all onnxruntime packages in current environment.[0m
+[32m[INFO] 2026-10-18 06:22:27,877 [RapidOCR] provider_config.py:203: Second, install onnxruntime-gpu by `pip install onnxruntime-gpu`.[0m
+[32m[INFO] 2026-10-18 06:22:27,877 [RapidOCR] provider_config.py:203: Note the onnxruntime-gpu version must match your cuda and cudnn version.[0m
+[32m[INFO] 2026-10-18 06:22:27,877 [RapidOCR] provider_config.py:203: You can refer this link: https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html[0m
+[32m[INFO] 2026-10-18 06:22:27,877 [RapidOCR] provider_config.py:203: Third, ensure CUDAExecutionProvider is in available providers list. e.g. ['CUDAExecutionProvider', 'CPUExecutionProvider'][0m
+[33m[WARNING] 2026-10-18 06:22:27,963 [RapidOCR] provider_config.py:103: CUDAExecutionProvider is not in available providers (['AzureExecutionProvider', 'CPUExecutionProvider']). Use AzureExecutionProvider inference by default.[0m
+[32m[INFO] 2026-10-18 06:22:27,963 [RapidOCR] provider_config.py:203: If you want to use CUDAExecutionProvider acceleration, you must do:(For reference only) If you want to use GPU acceleration, you must do:[0m
+[32m[INFO] 2026-10-18 06:22:27,963 [RapidOCR] provider_config.py:203: First, uninstall all onnxruntime packages in current environment.[0m
+[32m[INFO] 2026-10-18 06:22:27,963 [RapidOCR] provider_config.py:203: Second, install onnxruntime-gpu by `pip install onnxruntime-gpu`.[0m
+[32m[INFO] 2026-10-18 06:22:27,963 [RapidOCR] provider_config.py:203: Note the onnxruntime-gpu version must match your cuda and cudnn version.[0m
+[32m[INFO] 2026-10-18 06:22:27,964 [RapidOCR] provider_config.py:203: You can refer this link: https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html[0m
+[32m[INFO] 2026-10-18 06:22:27,964 [RapidOCR] provider_config.py:203: Third, ensure CUDAExecutionProvider is in available providers list. e.g. ['CUDAExecutionProvider', 'CPUExecutionProvider'][0m
+RESULT docling_pilot_scan_000 accuracy 0.8377 seconds 3.746 RSS_MB 2561.8 error None
+RESULT docling_pilot_digital_001 accuracy 1.0 seconds 0.083 RSS_MB 2408.6 error None
+RESULT docling_pilot_scan_001 accuracy 0.8182 seconds 2.447 RSS_MB 2576.5 error None
+RESULT docling_pilot_digital_002 accuracy 1.0 seconds 0.083 RSS_MB 2446.0 error None
+RESULT docling_pilot_scan_002 accuracy 0.9908 seconds 2.449 RSS_MB 2614.5 error None
+RESULT docling_pilot_digital_003 accuracy 1.0 seconds 0.077 RSS_MB 2457.6 error None
+RESULT docling_pilot_scan_003 accuracy 1.0 seconds 2.451 RSS_MB 2653.2 error None
+RESULT docling_pilot_digital_004 accuracy 1.0 seconds 0.083 RSS_MB 2454.3 error None
+RESULT docling_pilot_scan_004 accuracy 1.0 seconds 4.049 RSS_MB 2922.0 error None
+RESULT docling_pilot_table_000 accuracy 1.0 seconds 0.841 RSS_MB 2574.7 error None
+RESULT docling_pilot_table_001 accuracy 1.0 seconds 0.889 RSS_MB 2608.0 error None
+RESULT docling_pilot_table_002 accuracy 1.0 seconds 0.838 RSS_MB 2613.7 error None
+RESULT docling_pilot_table_003 accuracy 1.0 seconds 0.78 RSS_MB 2614.0 error None
+RESULT docling_pilot_table_004 accuracy 1.0 seconds 0.892 RSS_MB 2613.9 error None
+WORKER_EXIT docling 0
+STARTUP_AND_WARMUP tesseract 0.10530372200003058
+RESULT tesseract_pilot_digital_000 accuracy 1.0 seconds 1.046 RSS_MB 219.0 error None
+RESULT tesseract_pilot_scan_000 accuracy 0.9929 seconds 2.129 RSS_MB 223.3 error None
+RESULT tesseract_pilot_digital_001 accuracy 1.0 seconds 1.136 RSS_MB 263.8 error None
+RESULT tesseract_pilot_scan_001 accuracy 0.9986 seconds 2.012 RSS_MB 264.7 error None

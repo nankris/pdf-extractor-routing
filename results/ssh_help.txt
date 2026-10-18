@@ -1,0 +1,37 @@
+                                                                                
+ Usage: colab ssh [OPTIONS]                                                     
+                                                                                
+ Connect to a Colab runtime via SSH.                                            
+                                                                                
+ Bare ``colab ssh`` uses your only active session, or auto-creates one (like    
+ ``colab new``) if you have none, and opens a shell in ``/content``. With       
+ --proxy-mode it is a ProxyCommand-compatible WebSocket-stdio bridge; every     
+ flag above still applies (``-s NAME`` creates the session if missing,          
+ ``--gpu/--tpu`` set its accelerator, ``--rm`` stops it on disconnect).         
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --session     -s      <str>  Session name                                    │
+│ --proxy-mode                 Act as an OpenSSH ProxyCommand-compatible       │
+│                              WebSocket-stdio bridge (reads stdin, writes     │
+│                              stdout). Use in ~/.ssh/config as `ProxyCommand  │
+│                              colab ssh --proxy-mode -s SESS`. All flags      │
+│                              below also apply here.                          │
+│ --identity    -i      <str>  SSH private key whose public key is sent in the │
+│                              X-Colab-Ssh-Pubkey header (default: first of    │
+│                              ~/.ssh/id_ed25519, id_ecdsa).                   │
+│ --gpu                 <str>  GPU accelerator for a runtime created by this   │
+│                              command (T4, L4, G4, H100, A100). Used when the │
+│                              session is auto-created.                        │
+│ --tpu                 <str>  TPU accelerator for a runtime created by this   │
+│                              command (v5e1, v6e1). Used when the session is  │
+│                              auto-created.                                   │
+│ --high-mem                   Request a high-RAM machine shape when this      │
+│                              command auto-creates a runtime.                 │
+│ --rm                         Stop the runtime when the session ends. In      │
+│                              interactive mode this applies only to a runtime │
+│                              `colab ssh` auto-created; in --proxy-mode it    │
+│                              stops the bridged session on disconnect         │
+│                              (ephemeral ~/.ssh/config host).                 │
+│ --help        -h             Show this message and exit.                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

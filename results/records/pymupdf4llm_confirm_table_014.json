@@ -1,0 +1,1 @@
+{"id": "confirm_table_014", "split": "confirm", "type": "table", "engine": "pymupdf4llm", "accuracy": 1.0, "nes": 1.0, "cell_f1": 1.0, "lost_fields": 0, "total_fields": 47, "latency_s": 0.178354415000058, "peak_rss_mb": 398.5234375, "highwater_mb": 422.6953125, "error": null}

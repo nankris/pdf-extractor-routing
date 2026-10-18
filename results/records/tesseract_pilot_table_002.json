@@ -1,0 +1,1 @@
+{"id": "pilot_table_002", "split": "pilot", "type": "table", "engine": "tesseract", "accuracy": 0.0, "nes": 0.9991055456171736, "cell_f1": 0.0, "lost_fields": 65, "total_fields": 65, "latency_s": 1.7968335149998893, "peak_rss_mb": 267.5546875, "highwater_mb": 142.2734375, "error": null}

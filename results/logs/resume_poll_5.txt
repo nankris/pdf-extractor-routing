@@ -1,0 +1,48 @@
+Sun Oct 18 07:08:26 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |
+| N/A   69C    P0             32W /   72W |     946MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            7051      C   /usr/bin/python3                        938MiB |
++-----------------------------------------------------------------------------------------+
+RESULT docling_confirm_table_020 accuracy 1.0 seconds 3.406 RSS_MB 2767.2 error None
+RESULT docling_confirm_table_021 accuracy 1.0 seconds 3.358 RSS_MB 2708.3 error None
+RESULT docling_confirm_table_022 accuracy 1.0 seconds 3.315 RSS_MB 2796.2 error None
+RESULT docling_confirm_table_023 accuracy 1.0 seconds 2.774 RSS_MB 2770.6 error None
+RESULT docling_confirm_table_024 accuracy 1.0 seconds 0.889 RSS_MB 2548.8 error None
+RESULT docling_confirm_table_025 accuracy 1.0 seconds 0.902 RSS_MB 2585.6 error None
+RESULT docling_confirm_table_026 accuracy 1.0 seconds 0.625 RSS_MB 2556.7 error None
+RESULT docling_confirm_table_027 accuracy 1.0 seconds 3.326 RSS_MB 2772.0 error None
+RESULT docling_confirm_table_028 accuracy 1.0 seconds 0.887 RSS_MB 2585.4 error None
+RESULT docling_confirm_table_029 accuracy 1.0 seconds 3.377 RSS_MB 2774.3 error None
+RESULT docling_confirm_scan_000 accuracy 0.652 seconds 11.583 RSS_MB 2997.4 error None
+RESULT docling_confirm_scan_001 accuracy 0.4569 seconds 4.748 RSS_MB 2900.3 error None
+RESULT docling_confirm_scan_002 accuracy 0.8041 seconds 4.618 RSS_MB 2849.7 error None
+RESULT docling_confirm_scan_003 accuracy 0.7035 seconds 12.74 RSS_MB 3004.5 error None
+RESULT docling_confirm_scan_004 accuracy 0.6082 seconds 4.874 RSS_MB 2862.6 error None
+RESULT docling_confirm_scan_005 accuracy 0.7452 seconds 12.08 RSS_MB 2965.2 error None
+RESULT docling_confirm_scan_006 accuracy 0.7445 seconds 9.972 RSS_MB 2848.7 error None
+RESULT docling_confirm_scan_007 accuracy 0.5214 seconds 7.541 RSS_MB 2815.8 error None
+RESULT docling_confirm_scan_008 accuracy 0.5063 seconds 5.859 RSS_MB 2843.8 error None
+RESULT docling_confirm_scan_009 accuracy 0.2075 seconds 2.482 RSS_MB 2641.5 error None
+RESULT docling_confirm_scan_010 accuracy 0.2249 seconds 4.547 RSS_MB 2735.0 error None
+RESULT docling_confirm_scan_011 accuracy 0.6538 seconds 12.025 RSS_MB 2900.7 error None
+RECORD_COUNTS 60 252
+   4459       06:13 bash launch.sh
+   6342       04:15 python3 scripts/run.py confirm
+   7051       03:09 /usr/bin/python3 /content/exp131/scripts/run.py docling confirm
+CompletedProcess(args=['tar', '-czf', '/content/checkpoint131.tar.gz', '-C', 
+'/content/exp131', 'results', 'run.log'], returncode=0)

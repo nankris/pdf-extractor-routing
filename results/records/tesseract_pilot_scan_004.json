@@ -1,0 +1,1 @@
+{"id": "pilot_scan_004", "split": "pilot", "type": "scan", "engine": "tesseract", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 31, "latency_s": 1.2885174410000673, "peak_rss_mb": 263.4296875, "highwater_mb": 142.2734375, "error": null}

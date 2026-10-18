@@ -1,0 +1,114 @@
+{'pymupdf': '1.28.2', 'pymupdf4llm': '1.28.2', 'docling': '2.140.0', 'pdf2image': '1.17.0', 'rapidfuzz': '3.14.6', 'rapidocr': '3.10.0', 'torch': '2.11.0+cu130'}
+Sun Oct 18 06:21:39 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |
+| N/A   37C    P8             12W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+STARTUP_AND_WARMUP pymupdf 0.08107864099997641
+RESULT pymupdf_pilot_digital_000 accuracy 1.0 seconds 0.039 RSS_MB 58.2 error None
+RESULT pymupdf_pilot_scan_000 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_001 accuracy 1.0 seconds 0.038 RSS_MB 58.8 error None
+RESULT pymupdf_pilot_scan_001 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_002 accuracy 1.0 seconds 0.036 RSS_MB 58.8 error None
+RESULT pymupdf_pilot_scan_002 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_003 accuracy 1.0 seconds 0.013 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_scan_003 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_digital_004 accuracy 1.0 seconds 0.009 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_scan_004 accuracy 0.0 seconds 0.001 RSS_MB 0.0 error None
+RESULT pymupdf_pilot_table_000 accuracy 1.0 seconds 0.056 RSS_MB 59.2 error None
+RESULT pymupdf_pilot_table_001 accuracy 1.0 seconds 0.077 RSS_MB 60.3 error None
+RESULT pymupdf_pilot_table_002 accuracy 1.0 seconds 0.1 RSS_MB 61.3 error None
+RESULT pymupdf_pilot_table_003 accuracy 1.0 seconds 0.081 RSS_MB 61.5 error None
+RESULT pymupdf_pilot_table_004 accuracy 1.0 seconds 0.091 RSS_MB 61.5 error None
+WORKER_EXIT pymupdf 0
+rapidocr_api using backend: rapidocr
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+STARTUP_AND_WARMUP pymupdf4llm 1.8862817899999982
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_digital_000 accuracy 1.0 seconds 0.106 RSS_MB 340.2 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_000 accuracy 0.8329 seconds 2.151 RSS_MB 571.4 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_001 accuracy 1.0 seconds 0.105 RSS_MB 508.9 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_001 accuracy 0.9973 seconds 1.434 RSS_MB 745.7 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_002 accuracy 1.0 seconds 0.107 RSS_MB 469.5 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_002 accuracy 0.9934 seconds 1.393 RSS_MB 756.2 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_003 accuracy 1.0 seconds 0.107 RSS_MB 488.4 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_003 accuracy 1.0 seconds 1.069 RSS_MB 829.0 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_digital_004 accuracy 1.0 seconds 0.106 RSS_MB 536.5 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_scan_004 accuracy 1.0 seconds 1.119 RSS_MB 806.9 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_pilot_table_000 accuracy 1.0 seconds 0.186 RSS_MB 621.8 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_001 accuracy 1.0 seconds 0.195 RSS_MB 622.2 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_002 accuracy 1.0 seconds 0.237 RSS_MB 622.4 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_003 accuracy 1.0 seconds 0.192 RSS_MB 622.6 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+RESULT pymupdf4llm_pilot_table_004 accuracy 1.0 seconds 0.205 RSS_MB 622.6 error None
+WORKER_EXIT pymupdf4llm 0

@@ -1,0 +1,1 @@
+{"id": "pilot_digital_003", "split": "pilot", "type": "digital", "engine": "tesseract", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 55, "latency_s": 1.0948359750000236, "peak_rss_mb": 264.19921875, "highwater_mb": 142.2734375, "error": null}

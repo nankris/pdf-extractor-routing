@@ -1,0 +1,44 @@
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 127332 files and directories currently installed.)
+Preparing to unpack .../libpoppler-private-dev_24.02.0-1ubuntu9.10_amd64.deb ...
+Unpacking libpoppler-private-dev:amd64 (24.02.0-1ubuntu9.10) over (24.02.0-1ubuntu9.9) ...
+Preparing to unpack .../libpoppler-dev_24.02.0-1ubuntu9.10_amd64.deb ...
+Unpacking libpoppler-dev:amd64 (24.02.0-1ubuntu9.10) over (24.02.0-1ubuntu9.9) ...
+Preparing to unpack .../libpoppler134_24.02.0-1ubuntu9.10_amd64.deb ...
+Unpacking libpoppler134:amd64 (24.02.0-1ubuntu9.10) over (24.02.0-1ubuntu9.9) ...
+Selecting previously unselected package poppler-utils.
+Preparing to unpack .../poppler-utils_24.02.0-1ubuntu9.10_amd64.deb ...
+Unpacking poppler-utils (24.02.0-1ubuntu9.10) ...
+Setting up libpoppler134:amd64 (24.02.0-1ubuntu9.10) ...
+Setting up poppler-utils (24.02.0-1ubuntu9.10) ...
+Setting up libpoppler-dev:amd64 (24.02.0-1ubuntu9.10) ...
+Setting up libpoppler-private-dev:amd64 (24.02.0-1ubuntu9.10) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link
+

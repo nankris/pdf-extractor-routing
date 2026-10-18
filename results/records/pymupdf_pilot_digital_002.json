@@ -1,0 +1,1 @@
+{"id": "pilot_digital_002", "split": "pilot", "type": "digital", "engine": "pymupdf", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 45, "latency_s": 0.03612476000000697, "peak_rss_mb": 58.8203125, "highwater_mb": 58.59375, "error": null}

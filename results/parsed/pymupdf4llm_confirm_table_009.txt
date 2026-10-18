@@ -1,0 +1,17 @@
+|Position|Club|Played|Points|Wins|Draws|
+|---|---|---|---|---|---|
+|1|Málaga CF|42|79|22|13|
+|2|Atlético de Madrid B 1|42|74|21|11|
+|3|CD Numancia|42|73|21|10|
+|4|Sevilla FC|42|71|20|11|
+|5|Rayo Vallecano|42|71|19|14|
+|6|UD Las Palmas|42|68|17|17|
+|7|CD Toledo|42|65|18|11|
+|8|SD Compostela|42|61|16|13|
+|9|Sporting de Gijón|42|59|16|11|
+|10|CP Mérida|42|59|15|14|
+|11|UE Lleida|42|59|15|14|
+|12|Recreativo de Huelva|42|58|14|16|
+
+
+

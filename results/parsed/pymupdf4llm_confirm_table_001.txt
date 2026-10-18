@@ -1,0 +1,17 @@
+|Name of place|Number of counties|Principal county|Lower zip code|
+|---|---|---|---|
+|Abbott|1|Scott County|72944|
+|Abco|1|Hot Spring County||
+|Aberdeen|1|Monroe County|72134|
+|Acorn|1|Polk County|71953|
+|Ada|1|Conway County|72001|
+|Adams Field|1|Pulaski County|72202|
+|Adona|1|Perry County|72001|
+|Advance|1|Baxter County||
+|Aetna|1|Craighead County||
+|Aggie|1|Craighead County||
+|Agnos|1|Fulton County|72513|
+|Agricultural School|1|Columbia County||
+
+
+

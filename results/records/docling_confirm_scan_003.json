@@ -1,0 +1,1 @@
+{"id": "confirm_scan_003", "split": "confirm", "type": "scan", "engine": "docling", "accuracy": 0.7035364936042137, "nes": 0.7035364936042137, "cell_f1": null, "lost_fields": 57, "total_fields": 222, "latency_s": 12.739863961000083, "peak_rss_mb": 3004.53515625, "highwater_mb": 3027.578125, "error": null}

@@ -1,0 +1,36 @@
+Country ( exonym )
+
+Capital ( exonym )
+
+Country ( endonym )
+
+Capital (endonym )
+
+Official or native language(s)
+(al
+
+Afghanistan Kabul Afghanestan 72272222? Kaalu ???? Pashto / Dari ( Arabic script )
+
+Albania Tirana Shqipéria Tirané Albanian
+
+American Samoa Pago Pago Amerika S?moa American Samoa Pago Pago Pago Pago Samoan English
+
+Andorra Andorra la Vella Andorra Andorra la Vella Catalan
+
+Angola Luanda Angola Luanda Portuguese
+
+Anguilla The Valley Anguilla The Valley English
+
+Antigua and Barbuda Saint John's Antigua and Barbuda St. John's English
+
+Argentina Buenos Aires Argentina Buenos Aires Spanish
+
+Armenia Yerevan Hayastan 27272??? Yerevan 272222? Armenian ( Armenian alphabet )
+
+Aruba Oranjestad Aruba Aruba Oranjestad Oranjestad Dutch Papiamento
+
+Australia Canberra Australia Canberra English / Aboriginal native
+langua
+
+Austria Vienna Osterreich Wien German
+

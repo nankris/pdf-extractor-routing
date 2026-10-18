@@ -1,0 +1,9 @@
+{
+  "pymupdf": "1.28.2",
+  "pymupdf4llm": "1.28.2",
+  "docling": "2.140.0",
+  "pdf2image": "1.17.0",
+  "rapidfuzz": "3.14.6",
+  "rapidocr": "3.10.0",
+  "torch": "2.11.0+cu130"
+}

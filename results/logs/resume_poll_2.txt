@@ -1,0 +1,48 @@
+Sun Oct 18 07:05:23 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:00:03.0 Off |                    0 |
+| N/A   52C    P8             17W /   72W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+RESULT pymupdf4llm_confirm_scan_025 accuracy 0.8176 seconds 1.628 RSS_MB 939.9 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_confirm_scan_026 accuracy 0.4221 seconds 0.975 RSS_MB 968.6 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_confirm_scan_027 accuracy 0.6783 seconds 1.286 RSS_MB 968.6 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_confirm_scan_028 accuracy 0.3333 seconds 1.337 RSS_MB 981.1 error None
+
+=== Document parser messages ===
+Using RapidOCR for OCR processing.
+OCR on page.number=0/1.
+RESULT pymupdf4llm_confirm_scan_029 accuracy 0.5309 seconds 1.588 RSS_MB 962.9 error None
+WORKER_EXIT pymupdf4llm 0
+RECORD_COUNTS 60 180
+   4459       03:10 bash launch.sh
+   6342       01:12 python3 scripts/run.py confirm
+   7051       00:06 /usr/bin/python3 /content/exp131/scripts/run.py docling confirm
+CompletedProcess(args=['tar', '-czf', '/content/checkpoint131.tar.gz', '-C', 
+'/content/exp131', 'results', 'run.log'], returncode=0)

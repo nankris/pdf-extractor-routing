@@ -1,0 +1,1 @@
+{"id": "confirm_scan_019", "split": "confirm", "type": "scan", "engine": "pymupdf4llm", "accuracy": 0.6670224119530417, "nes": 0.6670224119530417, "cell_f1": null, "lost_fields": 65, "total_fields": 141, "latency_s": 1.5200763960001495, "peak_rss_mb": 947.85546875, "highwater_mb": 973.4140625, "error": null}

@@ -1,0 +1,1 @@
+{"id": "pilot_table_001", "split": "pilot", "type": "table", "engine": "pymupdf4llm", "accuracy": 1.0, "nes": 1.0, "cell_f1": 1.0, "lost_fields": 0, "total_fields": 78, "latency_s": 0.19479079000007005, "peak_rss_mb": 622.2109375, "highwater_mb": 855.921875, "error": null}

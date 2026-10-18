@@ -1,0 +1,1 @@
+{"id": "confirm_digital_019", "split": "confirm", "type": "digital", "engine": "docling", "accuracy": 1.0, "nes": 1.0, "cell_f1": null, "lost_fields": 0, "total_fields": 15, "latency_s": 0.05910327099991264, "peak_rss_mb": 2128.53515625, "highwater_mb": 2127.53515625, "error": null}

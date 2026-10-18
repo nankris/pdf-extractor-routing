@@ -1,0 +1,14 @@
+| Title                              | Director                           | Production                        | Music                              | Cast                               | Release date          |
+|------------------------------------|------------------------------------|-----------------------------------|------------------------------------|------------------------------------|-----------------------|
+| Arunthathi                         | M. L. Tandan & T. R. Sundaram      | T. R. Sundaram, Modern Theatres   | M. D. Parathasarathy & S. Rajeshwa | C. Honnappa Bhagavathar, U. R. Jee | 02.07.1943            |
+| Achayam (Vaarai Sena, Vamuna Thera |                                    |                                   |                                    |                                    |                       |
+| Dhaasippen or Jothi Malar          | Ellis R. Dungan                    | Bhuvaneshwari Pictures            | Lalitha Venkatraman & S. Rajeswara | T. R. Mahalingam, M. R. Santhanala | 25.01.1943/03.03.1943 |
+| Devakanya                          | R. Padmanaban                      | Padma Pictures                    | Palavangudi Sama Iyer              | C. Honnappa Bhagavathar, V. N. Jan | 16.01.1943            |
+| Harichandra\n(dubbed from Kannada) | A. V. Meiyappan                    | A. V. Meiyappan, AVM Productions  |                                    | R. Nagendra Rao, M. V. Subbaiah Na |                       |
+| Kaaraikkal Ammaiyar or Moondru The | C. V. Raman                        | Kanthan Company-C. V. Raman       |                                    | V. A. Chellappa, K. Sarangkapani,  | 22.09.1943            |
+| Kubera Kuchela                     | R. S. Mani                         | M. Somasundaram & S. K. Mohideen, | Kunnakudi Venkatarama Iyer & N. S. | P. U. Chinnappa, N. S. Krishnan, T | 14.06.1943            |
+| Kumara Kulothungan & Asattupillai  |                                    | Deccan Cineton                    |                                    | C. D. Kannapiran, G. Gopal, S. S.  |                       |
+| Mangamma Sabatham                  | Acharya (T. G. Raghavanchari)      | S. S. Vasan, Gemini Studios       | S. Rajeswara Rao                   | Ranjan, Vasundhara Devi, N. S. Kri |                       |
+| Sivakavi                           | P. K. Raja Sandow & S. M. Sriramul | S. M. Sriramulu Naidu, Pakshiraja | Papanasam Sivan & G. Ramanathan    | M. K. Thyagaraja Bhagavathar, S. J | 10.04.1943            |
+| Diwan Bahadur                      | T. R. Sundaram                     | T. R. Sundaram, Modern Theatres   |                                    | T. R. Ramachandran, V. Suseela, Ka | 28.10.1943            |
+| Utthami                            | R. Prakash                         | Shyamala Pictures                 | T. P. Rajagopalan-K. V. Naidu      | M. Lakshmanan, M. Lakshmi, C. V. V |                       |
