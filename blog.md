@@ -54,6 +54,6 @@ The policy also assumes somebody already knows the page type. No classifier was 
 
 The provisional mapping suggested by these pages is PyMuPDF for digital text and regular tables, and PyMuPDF4LLM for scans. It matches the observed best-single composite and saves some warm time by using the lightweight reader where accuracy ties. That mapping was selected after seeing confirmation results. It is a candidate for a new test, not evidence that the original routing prediction succeeded.
 
-My practical takeaway is to validate extraction choices against the information your application needs. Keep independent labels, freeze the policy before testing it, and preserve the misses alongside the wins. All parsed text and cell outputs are retained for the next experiment, where the consequences downstream can be tested directly.
+My practical takeaway is to validate extraction choices against the information your application needs. Keep independent labels, freeze the policy before testing it, and preserve the misses alongside the wins. All parsed text and cell outputs are retained so that the downstream consequences can be tested directly.
 
 Timing: estimated 100 min; actual 62.64 min; NVIDIA L4; <=2.07 (conservative observed account-debit bound) CU.

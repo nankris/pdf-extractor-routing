@@ -1,4 +1,4 @@
-# Experiment 131: PDF extraction and routing
+# PDF extraction and routing
 
 ## Question and preregistration (before any extraction)
 Can a fixed document-type router improve accuracy and latency over one universal extractor?
@@ -23,10 +23,10 @@ Latency: elapsed extraction including per-page rendering, excluding imports/mode
 Bootstrap: 10,000 paired page resamples within each type, seed 131. Report mean 95% percentile CIs, H1 adjusted intervals above, H2 paired differences and fractional latency reduction. Only confirmatory pages enter verdicts. Pilot and confirm outputs stored separately; resume by per-engine/per-page result files.
 
 ## Reproduction and deliverables
-Source repository cloned inside this folder; reuse its text scoring module (copy with provenance) rather than its corpus, because its clean-text reference is extractor-derived and it lacks 30 independent scan/table items. Scripts, raw results, parsed text, manifest, logs, PNG figures, table image, writeup and blog retained. Never push.
+Source repository cloned inside this folder; reuse its text scoring module (copy with provenance) rather than its corpus, because its clean-text reference is extractor-derived and it lacks 30 independent scan/table items. Scripts, raw results, parsed text, manifest, logs, PNG figures, table image, write-up and article retained.
 
 ## Timing and resources
-Timing: estimated 100 minutes; actual 62.64 minutes; NVIDIA L4; <=2.07 CU conservative observed account-debit bound (cap 6). Initial balance 133.25, final 131.18 CU. Exact experiment billing is unavailable on the shared account; lifecycle duration at 1.54 CU/hour estimates <=1.48 CU for this experiment, conservatively bounding the old allocation by its pruning time. See results/timing.json and retained usage logs. Session b8-131 explicitly stopped.
+Timing: estimated 100 minutes; actual 62.64 minutes; NVIDIA L4; <=2.07 CU conservative observed account-debit bound (cap 6). Initial balance 133.25, final 131.18 CU. Exact experiment billing is unavailable on the shared Colab account; lifecycle duration at 1.54 CU/hour estimates <=1.48 CU for this experiment, conservatively bounding the old allocation by its pruning time. See results/timing.json and retained usage logs. The Colab session was stopped explicitly.
 
 ## Final results (preregistration above preserved)
 
@@ -42,9 +42,9 @@ PyMuPDF4LLM tied or led the three type means: digital NES 100%, table cell F1 99
 
 The provisional policy was selected on confirmation using highest mean accuracy, with fastest engine breaking exact ties. It requires a fresh validation set and is not evidence for H2. It assumes known page types. It does not generalize to complex/merged tables, mixed pages, long documents or charts. The fixed policy and provisional mapping are both retained in scripts/route.py.
 
-Main reports: [writeup.md](writeup.md), [blog.md](blog.md). Publication assets: [main table](figures/table.png), [accuracy](figures/accuracy_by_type.png), [accuracy/latency](figures/accuracy_latency.png), [host memory](figures/memory.png), [run evidence](figures/colab_run.txt).
+Main reports: [writeup.md](writeup.md), [blog.md](blog.md). Figures: [main table](figures/table.png), [accuracy](figures/accuracy_by_type.png), [accuracy/latency](figures/accuracy_latency.png), [host memory](figures/memory.png), [run evidence](figures/colab_run.txt).
 
-Raw per-page metrics: results/raw_metrics.csv and results/records/. Bootstrap results: results/summary.json. Lost fields: results/lost_fields.csv. For experiment 132, use results/parsed_index.csv and the 420 text files plus 420 cell lists under results/parsed/. Manifest contains source dataset/IDs, transformed truth, PDFs and hashes. No LLM used; served-model input/output tokens both zero.
+Raw per-page metrics: results/raw_metrics.csv and results/records/. Bootstrap results: results/summary.json. Lost fields: results/lost_fields.csv. For downstream work (for example my [RAG chunk-size test](https://github.com/nankris/rag-chunk-size-flip)), use results/parsed_index.csv and the 420 text files plus 420 cell lists under results/parsed/. Manifest contains source dataset/IDs, transformed truth, PDFs and hashes. No LLM used; served-model input/output tokens both zero.
 
 Important measurement limits: FUNSD reference order affects NES. Table cell F1 ignores positions/spans; Tesseract flat text receives zero structured cell F1 while its table NES is still saved. Two long escaped-sequence cells have wrapping-related exact-match misses shared by the structured engines. Some 25 ms memory samples missed very fast PyMuPDF pages: zero samples are flagged missing, not zero usage. All process high-water readings are retained. Memory chart is sampled host RSS, separate from device memory. Warm timings exclude startup and use one serial pass. See results/deviations.md for transport recovery and the RapidOCR version difference.
 

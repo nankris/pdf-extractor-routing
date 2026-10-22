@@ -1,4 +1,4 @@
-"""Render the report and post from saved, confirm-only statistics."""
+"""Render the write-up and article from saved, confirm-only statistics."""
 import json,re
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent
@@ -57,7 +57,7 @@ The source [article](https://medium.com/@hraju115/i-benchmarked-8-pdf-extractors
 
 {time_line}
 
-Artifacts: `figures/accuracy_by_type.png`, `figures/accuracy_latency.png`, `figures/memory.png`, `figures/table.png`; `figures/colab_run.txt`; `results/raw_metrics.csv`; `results/summary.json`; `results/manifest.json`; `results/parsed_index.csv`. All 420 parsed text files and cell lists are under `results/parsed/` for experiment 132. Software and hardware evidence are retained. Reproduction: `scripts/README.md`.
+Artifacts: `figures/accuracy_by_type.png`, `figures/accuracy_latency.png`, `figures/memory.png`, `figures/table.png`; `figures/colab_run.txt`; `results/raw_metrics.csv`; `results/summary.json`; `results/manifest.json`; `results/parsed_index.csv`. All 420 parsed text files and cell lists are under `results/parsed/` for downstream experiments such as my [RAG chunk-size test](https://github.com/nankris/rag-chunk-size-flip). Software and hardware evidence are retained. Reproduction: `scripts/README.md`.
 '''
 (R/'writeup.md').write_text(text)
 blog=f'''# I tested a PDF router on fresh pages. Here is what survived.
@@ -112,7 +112,7 @@ Version details mattered too. This PyMuPDF4LLM installation logged RapidOCR, whi
 
 The policy also assumes somebody already knows the page type. No classifier was timed, and no classification mistakes were injected. Even a successful result here would be an upper bound on a deployed router with those additional costs.
 
-The provisional mapping suggested by these pages is PyMuPDF for digital text and regular tables, and PyMuPDF4LLM for scans. It matches the observed best-single composite and saves some warm time by using the lightweight reader where accuracy ties. That mapping was selected after seeing confirmation results. It is a candidate for a new test, not evidence that the original routing prediction succeeded.\n\nMy practical takeaway is to validate extraction choices against the information your application needs. Keep independent labels, freeze the policy before testing it, and preserve the misses alongside the wins. All parsed text and cell outputs are retained for the next experiment, where the consequences downstream can be tested directly.
+The provisional mapping suggested by these pages is PyMuPDF for digital text and regular tables, and PyMuPDF4LLM for scans. It matches the observed best-single composite and saves some warm time by using the lightweight reader where accuracy ties. That mapping was selected after seeing confirmation results. It is a candidate for a new test, not evidence that the original routing prediction succeeded.\n\nMy practical takeaway is to validate extraction choices against the information your application needs. Keep independent labels, freeze the policy before testing it, and preserve the misses alongside the wins. All parsed text and cell outputs are retained so that the downstream consequences can be tested directly.
 
 {time_line}
 '''

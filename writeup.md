@@ -57,4 +57,4 @@ The source [article](https://medium.com/@hraju115/i-benchmarked-8-pdf-extractors
 
 Timing: estimated 100 min; actual 62.64 min; NVIDIA L4; <=2.07 (conservative observed account-debit bound) CU.
 
-Artifacts: `figures/accuracy_by_type.png`, `figures/accuracy_latency.png`, `figures/memory.png`, `figures/table.png`; `figures/colab_run.txt`; `results/raw_metrics.csv`; `results/summary.json`; `results/manifest.json`; `results/parsed_index.csv`. All 420 parsed text files and cell lists are under `results/parsed/` for experiment 132. Software and hardware evidence are retained. Reproduction: `scripts/README.md`.
+Artifacts: `figures/accuracy_by_type.png`, `figures/accuracy_latency.png`, `figures/memory.png`, `figures/table.png`; `figures/colab_run.txt`; `results/raw_metrics.csv`; `results/summary.json`; `results/manifest.json`; `results/parsed_index.csv`. All 420 parsed text files and cell lists are under `results/parsed/` for downstream experiments such as my [RAG chunk-size test](https://github.com/nankris/rag-chunk-size-flip). Software and hardware evidence are retained. Reproduction: `scripts/README.md`.

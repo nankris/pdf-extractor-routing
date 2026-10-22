@@ -3,7 +3,7 @@ from pathlib import Path
 R=Path(__file__).resolve().parent.parent
 s=json.loads((R/'results/summary.json').read_text());t=json.loads((R/'results/timing.json').read_text());p=R/'README.md';text=p.read_text().split('\n## Final results')[0]
 old='Timing: estimated 100 minutes (setup 25, GPU run 45, evaluation 10, writeup 20); actual pending. GPU: L4 requested. CU cap 6; initial account balance 133.25 CU. See results/timing.json and results/usage logs for final resource accounting.'
-new=f"Timing: estimated 100 minutes; actual {t['actual_minutes']} minutes; NVIDIA L4; <=2.07 CU conservative observed account-debit bound (cap 6). Initial balance 133.25, final 131.18 CU. Exact experiment billing is unavailable on the shared account; lifecycle duration at 1.54 CU/hour estimates <=1.48 CU for this experiment, conservatively bounding the old allocation by its pruning time. See results/timing.json and retained usage logs. Session b8-131 explicitly stopped."
+new=f"Timing: estimated 100 minutes; actual {t['actual_minutes']} minutes; NVIDIA L4; <=2.07 CU conservative observed account-debit bound (cap 6). Initial balance 133.25, final 131.18 CU. Exact experiment billing is unavailable on the shared Colab account; lifecycle duration at 1.54 CU/hour estimates <=1.48 CU for this experiment, conservatively bounding the old allocation by its pruning time. See results/timing.json and retained usage logs. The Colab session was stopped explicitly."
 text=re.sub(r'^Timing: estimated 100 minutes.*$',new,text,flags=re.MULTILINE)
 text+='''
 ## Final results (preregistration above preserved)
@@ -20,9 +20,9 @@ PyMuPDF4LLM tied or led the three type means: digital NES 100%, table cell F1 99
 
 The provisional policy was selected on confirmation using highest mean accuracy, with fastest engine breaking exact ties. It requires a fresh validation set and is not evidence for H2. It assumes known page types. It does not generalize to complex/merged tables, mixed pages, long documents or charts. The fixed policy and provisional mapping are both retained in scripts/route.py.
 
-Main reports: [writeup.md](writeup.md), [blog.md](blog.md). Publication assets: [main table](figures/table.png), [accuracy](figures/accuracy_by_type.png), [accuracy/latency](figures/accuracy_latency.png), [host memory](figures/memory.png), [run evidence](figures/colab_run.txt).
+Main reports: [writeup.md](writeup.md), [blog.md](blog.md). Figures: [main table](figures/table.png), [accuracy](figures/accuracy_by_type.png), [accuracy/latency](figures/accuracy_latency.png), [host memory](figures/memory.png), [run evidence](figures/colab_run.txt).
 
-Raw per-page metrics: results/raw_metrics.csv and results/records/. Bootstrap results: results/summary.json. Lost fields: results/lost_fields.csv. For experiment 132, use results/parsed_index.csv and the 420 text files plus 420 cell lists under results/parsed/. Manifest contains source dataset/IDs, transformed truth, PDFs and hashes. No LLM used; served-model input/output tokens both zero.
+Raw per-page metrics: results/raw_metrics.csv and results/records/. Bootstrap results: results/summary.json. Lost fields: results/lost_fields.csv. For downstream work (for example my [RAG chunk-size test](https://github.com/nankris/rag-chunk-size-flip)), use results/parsed_index.csv and the 420 text files plus 420 cell lists under results/parsed/. Manifest contains source dataset/IDs, transformed truth, PDFs and hashes. No LLM used; served-model input/output tokens both zero.
 
 Important measurement limits: FUNSD reference order affects NES. Table cell F1 ignores positions/spans; Tesseract flat text receives zero structured cell F1 while its table NES is still saved. Two long escaped-sequence cells have wrapping-related exact-match misses shared by the structured engines. Some 25 ms memory samples missed very fast PyMuPDF pages: zero samples are flagged missing, not zero usage. All process high-water readings are retained. Memory chart is sampled host RSS, separate from device memory. Warm timings exclude startup and use one serial pass. See results/deviations.md for transport recovery and the RapidOCR version difference.
 

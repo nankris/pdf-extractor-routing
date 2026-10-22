@@ -8,7 +8,7 @@ All paths are relative to the experiment root. Use a Colab L4 for extraction. No
 4. `python scripts/audit.py` checks all input hashes, unique dataset IDs, result completeness and parsed outputs.
 5. `python scripts/analyze.py` regenerates raw CSV, summary JSON, bootstrap intervals and four PNGs, including the table image. Confirmation only determines verdicts.
 
-`poll_remote.py` takes a checkpoint from only `/content/exp131` and reports detached process status. A tar return code of 1 during an active job can mean a file changed while being archived; repeat after completion. Check `FINISHED confirm`, 420 result records and the audit before stopping the session.
+`poll_remote.py` takes a checkpoint from only `/content/pdf-routing` and reports detached process status. A tar return code of 1 during an active job can mean a file changed while being archived; repeat after completion. Check `FINISHED confirm`, 420 result records and the audit before stopping the session.
 
 `route.py` implements the preregistered mapping. It requires a caller-supplied type. It does not implement or evaluate automatic classification.
 
@@ -16,4 +16,4 @@ All paths are relative to the experiment root. Use a Colab L4 for extraction. No
 
 After analysis, `python scripts/report.py` builds writeup.md and a 900-1,300-word blog.md from summary.json and timing.json. Re-run after finalizing timing. The word-count and no-em-dash checks are built into that script.
 
-For experiment 132, start with `results/parsed_index.csv`: each row identifies its input page, split, type, engine, text and structured-cell path, and whether it belongs to the preregistered route. The corpus manifest supplies independent truth and PDF paths. Empty `.txt` files are meaningful empty extraction outputs and must not be discarded silently.
+For downstream work (for example my [RAG chunk-size test](https://github.com/nankris/rag-chunk-size-flip)), start with `results/parsed_index.csv`: each row identifies its input page, split, type, engine, text and structured-cell path, and whether it belongs to the preregistered route. The corpus manifest supplies independent truth and PDF paths. Empty `.txt` files are meaningful empty extraction outputs and must not be discarded silently.
