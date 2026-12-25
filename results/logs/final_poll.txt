@@ -42,5 +42,5 @@ FINISHED confirm
 Sun Oct 18 07:13:15 AM UTC 2026
 RECORD_COUNTS 60 360
 
-CompletedProcess(args=['tar', '-czf', '/content/checkpoint131.tar.gz', '-C', 
-'/content/exp131', 'results', 'run.log'], returncode=0)
+CompletedProcess(args=['tar', '-czf', '/content/checkpoint-pdf.tar.gz', '-C', 
+'/content/pdf-extractor-routing', 'results', 'run.log'], returncode=0)

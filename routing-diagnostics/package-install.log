@@ -1,0 +1,19 @@
+Using Python 3.12.15 environment at: <local-env>
+Resolved 13 packages in 404ms
+Downloading pymupdf (24.6MiB)
+Downloading onnxruntime (22.7MiB)
+Downloading rapidfuzz (3.0MiB)
+Downloading pymupdf-layout (41.0MiB)
+ Downloaded rapidfuzz
+ Downloaded onnxruntime
+ Downloaded pymupdf
+ Downloaded pymupdf-layout
+Prepared 7 packages in 529ms
+Installed 7 packages in 6ms
+ + flatbuffers==25.12.19
+ + onnxruntime==1.31.0
+ + protobuf==7.36.2
+ + pymupdf==1.28.2
+ + pymupdf-layout==1.28.2
+ + pymupdf4llm==1.28.2
+ + rapidfuzz==3.14.6

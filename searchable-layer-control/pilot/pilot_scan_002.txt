@@ -1,0 +1,3 @@
+foafkey: foaf, pgp, key distribution, and bloom filters \\foaf/loaf and bloom filters have a lot of interesting properties for social\network and whitelist distribution.\\i think we can go one level higher though and include gpg/openpgp key\fingerpring distribution in the foaf file for simple web-of-trust based key\distribution.\\what if we
+used foaf and included the pgp key fingerprint(s) for identities?\this could mean a lot. you include the pgp key fingerprints within the foaf\file of your direct friends and then include a bloom filter of the pgp key\fingerprints of your entire whitelist (the source foaf file would of course need\to be encrypted ).\\your whitelist would be
+populated from the social network as your client\discovered new identit ...\\

@@ -43,6 +43,6 @@ RESULT tesseract_confirm_digital_009 accuracy 1.0 seconds 0.974 RSS_MB 262.0 err
 RECORD_COUNTS 60 280
    4459       08:51 bash launch.sh
    6342       06:53 python3 scripts/run.py confirm
-   9358       00:11 /usr/bin/python3 /content/exp131/scripts/run.py tesseract confirm
-CompletedProcess(args=['tar', '-czf', '/content/checkpoint131.tar.gz', '-C', 
-'/content/exp131', 'results', 'run.log'], returncode=0)
+   9358       00:11 /usr/bin/python3 /content/pdf-extractor-routing/scripts/run.py tesseract confirm
+CompletedProcess(args=['tar', '-czf', '/content/checkpoint-pdf.tar.gz', '-C', 
+'/content/pdf-extractor-routing', 'results', 'run.log'], returncode=0)

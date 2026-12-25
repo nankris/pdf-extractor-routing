@@ -43,6 +43,6 @@ RESULT pymupdf4llm_confirm_scan_002 accuracy 0.853 seconds 2.232 RSS_MB 664.0 er
 RECORD_COUNTS 60 153
    4459       02:21 bash launch.sh
    6342       00:22 python3 scripts/run.py confirm
-   6454       00:18 /usr/bin/python3 /content/exp131/scripts/run.py pymupdf4llm confirm
-CompletedProcess(args=['tar', '-czf', '/content/checkpoint131.tar.gz', '-C', 
-'/content/exp131', 'results', 'run.log'], returncode=0)
+   6454       00:18 /usr/bin/python3 /content/pdf-extractor-routing/scripts/run.py pymupdf4llm confirm
+CompletedProcess(args=['tar', '-czf', '/content/checkpoint-pdf.tar.gz', '-C', 
+'/content/pdf-extractor-routing', 'results', 'run.log'], returncode=0)

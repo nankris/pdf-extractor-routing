@@ -43,6 +43,6 @@ RESULT docling_confirm_scan_023 accuracy 0.4521 seconds 3.301 RSS_MB 2892.6 erro
 RECORD_COUNTS 60 264
    4459       07:58 bash launch.sh
    6342       05:59 python3 scripts/run.py confirm
-   7051       04:53 /usr/bin/python3 /content/exp131/scripts/run.py docling confirm
-CompletedProcess(args=['tar', '-czf', '/content/checkpoint131.tar.gz', '-C', 
-'/content/exp131', 'results', 'run.log'], returncode=0)
+   7051       04:53 /usr/bin/python3 /content/pdf-extractor-routing/scripts/run.py docling confirm
+CompletedProcess(args=['tar', '-czf', '/content/checkpoint-pdf.tar.gz', '-C', 
+'/content/pdf-extractor-routing', 'results', 'run.log'], returncode=0)

@@ -1,0 +1,2 @@
+name address city state zip age 1. 2. 3. smoking 85201976 marden - kane, inc. true "you found it" sweepstakes second prize winner travel information sheet the destination in the continental united states i wish to travel to is: home phone business phone
+name of guest relationship to winner please list three alternative dates you would like to travel major airport nearest your home airline: (check one) non- smoking special dietary requirements any additional information you would like to provide

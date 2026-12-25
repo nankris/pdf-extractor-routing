@@ -1,0 +1,14 @@
+{
+  "claim_groups": 33,
+  "numeric_occurrences": 245,
+  "all_occurrences": 327,
+  "by_document": {
+    "Starting candidate": 99,
+    "Final candidate": 78,
+    "routing-diagnostics/scan-table.json": 20,
+    "mixed-content-controls/figure-data.json": 12,
+    "image-storage-ablation/figure-data.json": 21,
+    "searchable-layer-control/figure-data.json": 15
+  },
+  "numerical_fixes": 0
+}

@@ -1,0 +1,130 @@
+{
+  "conditions": {
+    "original": {
+      "text_first": {
+        "correct": 3,
+        "n": 3,
+        "wilson_ci": [
+          0.4385029682449681,
+          1.0
+        ]
+      },
+      "largest_first": {
+        "correct": 3,
+        "n": 3,
+        "wilson_ci": [
+          0.4385029682449681,
+          1.0
+        ]
+      },
+      "union_first": {
+        "correct": 3,
+        "n": 3,
+        "wilson_ci": [
+          0.4385029682449681,
+          1.0
+        ]
+      },
+      "content_f1": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "single": {
+      "text_first": {
+        "correct": 0,
+        "n": 3,
+        "wilson_ci": [
+          0.0,
+          0.561497031755032
+        ]
+      },
+      "largest_first": {
+        "correct": 3,
+        "n": 3,
+        "wilson_ci": [
+          0.4385029682449681,
+          1.0
+        ]
+      },
+      "union_first": {
+        "correct": 3,
+        "n": 3,
+        "wilson_ci": [
+          0.4385029682449681,
+          1.0
+        ]
+      },
+      "content_f1": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "strips": {
+      "text_first": {
+        "correct": 0,
+        "n": 3,
+        "wilson_ci": [
+          0.0,
+          0.561497031755032
+        ]
+      },
+      "largest_first": {
+        "correct": 0,
+        "n": 3,
+        "wilson_ci": [
+          0.0,
+          0.561497031755032
+        ]
+      },
+      "union_first": {
+        "correct": 3,
+        "n": 3,
+        "wilson_ci": [
+          0.4385029682449681,
+          1.0
+        ]
+      },
+      "content_f1": {
+        "mean": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "bootstrap_draws": 10000,
+  "seed": 20261025,
+  "integrity": [
+    {
+      "id": "pilot_scan_000",
+      "render_sha256": "37d670b7c3e91ef73be8440b79728403499e8d8bf69f599ef1ece2b55f9d669e",
+      "pixels_equal": true
+    },
+    {
+      "id": "pilot_scan_001",
+      "render_sha256": "bf33e3ec8cb6e279bc9c027541a010f895f4c211852eb7a618819b279416a41b",
+      "pixels_equal": true
+    },
+    {
+      "id": "pilot_scan_002",
+      "render_sha256": "67da89c2b95e3ed812003d0cdc595de81c681136dc48aba71182ec9a5c651646",
+      "pixels_equal": true
+    }
+  ],
+  "runtime_seconds": 0.5748454249987844,
+  "peak_rss_mib": 121.390625,
+  "pymupdf_version": "1.28.2",
+  "pass_seconds": [
+    0.0185499409926706,
+    0.015393078014312778,
+    0.01451733899739338
+  ]
+}

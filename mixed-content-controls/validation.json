@@ -1,0 +1,9 @@
+{
+  "feature_rows": 360,
+  "score_rows": 60,
+  "header_outputs_verified": 30,
+  "subtitle_characters": 156,
+  "image_references_exist": true,
+  "post_sha256": "f0aaa7ab27b2f6df478a85ed2e55e8e9aa4b7d100a4ce4d3482c4705a5ac972e",
+  "validation_note": "An initial check incorrectly assumed an older draft backup matched the input draft. That check was removed; the input draft was never written by this work."
+}

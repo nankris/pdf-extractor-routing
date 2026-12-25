@@ -1,0 +1,4 @@
+id,characters,images,largest_coverage,union_coverage,text_first,largest_first,union_first,seconds,content_f1,normalized_exact,pixels_equal,render_sha256,pdf_sha256
+pilot_scan_000,709,1,1.0,1.0,digital,scan,scan,0.003237883996916935,1.0,True,True,8308c81a21e63aff2b7f3524f72fdd0fd3dbbe4309ac2385e0883a0edb1c8bcc,62d9f2ad59a2306c33dbfb738a5ce81fea4fff7b08701b903000586c2062331b
+pilot_scan_001,635,1,1.0,1.0,digital,scan,scan,0.0028459749883040786,1.0,True,True,2cbed2d1d869aea04b22ca081442959efd473131dfab5a1668b9f8733e0d7262,23c68d032764545360b08fd29c4aac3403590349669dcd5411c49edc05ddc3a5
+pilot_scan_002,650,1,1.0,1.0,digital,scan,scan,0.002993993999552913,1.0,True,True,71b5dfa87ef7396988773d054ee1c3801221d6663532d6536f50d03a2e7aac69,8e948a97453544ccd07025b26f446179fa8cc3b7b2c914b4362bbbf8e3fb290e

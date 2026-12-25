@@ -1,0 +1,24 @@
+{
+  "headers": [
+    "Rule",
+    "Unnecessary OCR dispatch",
+    "95% Wilson interval"
+  ],
+  "rows": [
+    [
+      "Text first",
+      "0/30",
+      "0.00\u201311.35%"
+    ],
+    [
+      "Largest image first",
+      "30/30",
+      "88.65\u2013100.00%"
+    ],
+    [
+      "Image union first",
+      "30/30",
+      "88.65\u2013100.00%"
+    ]
+  ]
+}

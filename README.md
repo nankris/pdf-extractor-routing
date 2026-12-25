@@ -49,3 +49,14 @@ Raw per-page metrics: results/raw_metrics.csv and results/records/. Bootstrap re
 Important measurement limits: FUNSD reference order affects NES. Table cell F1 ignores positions/spans; Tesseract flat text receives zero structured cell F1 while its table NES is still saved. Two long escaped-sequence cells have wrapping-related exact-match misses shared by the structured engines. Some 25 ms memory samples missed very fast PyMuPDF pages: zero samples are flagged missing, not zero usage. All process high-water readings are retained. Memory chart is sampled host RSS, separate from device memory. Warm timings exclude startup and use one serial pass. See results/deviations.md for transport recovery and the RapidOCR version difference.
 
 Reproduce with scripts/README.md. Preregistration commit 4b59cf0 predates extraction; latency-instrumentation correction c4d6b65 predates confirmation. Source metric provenance and MIT attribution are in results/source_provenance.json and scripts/SOURCE_LICENSE. The original allocation was lost before resume; the saved pilot was recovered and the fresh confirmation ran as one detached VM job, with checkpoints copied back repeatedly. Approximate stage timing includes the interruption/recovery, so wall time is longer than active extraction.
+
+## Follow-up audits (CPU, saved corpus)
+
+These audits re-score and stress-test the saved run. They do not change the preregistered verdicts (H1 DISPROVEN, H2 DISPROVEN). The frozen rules are in [PLAN.md](PLAN.md).
+
+- [routing-diagnostics/](routing-diagnostics/): scan metric and OCR controls, plus a text-layer classifier counterexample.
+- [mixed-content-controls/](mixed-content-controls/): mixed-content dispatch loss, where a text header changed routing.
+- [image-storage-ablation/](image-storage-ablation/): pixel-identical pages dispatched differently depending on image storage.
+- [searchable-layer-control/](searchable-layer-control/): hidden-text negative control; image coverage does not establish OCR need.
+- [verification/](verification/): number audit tracing reported values to saved outputs.
+- [issues-found/](issues-found/): issues 03-09 from these audits.

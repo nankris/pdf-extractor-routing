@@ -1,0 +1,42 @@
+{
+  "n": 3,
+  "construction_gates_passed": 3,
+  "content_f1": {
+    "mean": 1.0,
+    "ci": [
+      1.0,
+      1.0
+    ]
+  },
+  "unnecessary_scan_dispatch": {
+    "text_first": {
+      "k": 0,
+      "n": 3,
+      "wilson_ci": [
+        0.0,
+        0.561497031755032
+      ]
+    },
+    "largest_first": {
+      "k": 3,
+      "n": 3,
+      "wilson_ci": [
+        0.4385029682449681,
+        1.0
+      ]
+    },
+    "union_first": {
+      "k": 3,
+      "n": 3,
+      "wilson_ci": [
+        0.4385029682449681,
+        1.0
+      ]
+    }
+  },
+  "bootstrap_draws": 10000,
+  "seed": 20261026,
+  "runtime_seconds": 0.15266767000139225,
+  "peak_rss_mib": 107.70703125,
+  "pymupdf_version": "1.28.2"
+}

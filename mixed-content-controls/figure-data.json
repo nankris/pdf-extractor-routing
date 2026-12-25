@@ -1,0 +1,22 @@
+[
+  [
+    "Text-first: original pages",
+    "90/90",
+    "\u2014"
+  ],
+  [
+    "Text-first: scans with header",
+    "0/30",
+    "0.09% [0.00, 0.23]"
+  ],
+  [
+    "Image-first: original pages",
+    "90/90",
+    "\u2014"
+  ],
+  [
+    "Image-first: scans with header",
+    "30/30",
+    "OCR output not measured"
+  ]
+]

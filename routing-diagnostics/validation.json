@@ -1,0 +1,6 @@
+{
+  "scan_scores_match_archive": true,
+  "scan_metric_rows": 120,
+  "classifier_calls": 270,
+  "ocr_disabled_pages": 30
+}
